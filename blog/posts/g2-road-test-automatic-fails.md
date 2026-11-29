@@ -118,7 +118,7 @@ There is no published number. Minor errors are marked on the scoresheet and adde
 
 ### How long do you wait to retake the G2 test after failing?
 
-DriveTest says you generally must wait at least 10 days between road tests, and you pay the road test fee again.
+DriveTest says you generally must wait at least 10 days between road tests, and you pay the road test fee again. Our guide to [what to do after a failed G2 road test](/blog/failed-g2-road-test-what-next/) covers the retest step by step.
 
 ### Can I use my parent's car for the G2 road test?
 
