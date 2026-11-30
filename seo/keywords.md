@@ -75,3 +75,4 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Driving lessons in Scarborough (driving lessons Scarborough)
 - [x] How to pass the G1 knowledge test in Ontario (G1 knowledge test Ontario)
 - [x] Failed your G2 road test? What happens next (failed G2 road test, G2 retest Ontario)
+- [x] How to make a safe left turn on your road test (left turn road test Ontario)

@@ -64,7 +64,7 @@ Each DriveTest centre has its own mix of roads, school zones and tricky intersec
 - **Downsview** in North York
 - **Oshawa**
 
-Knowing where the school zones, speed changes and busy left turns are makes the test feel familiar instead of surprising.
+Knowing where the school zones, speed changes and busy left turns are makes the test feel familiar instead of surprising. If left turns worry you, read our step by step guide to [making a safe left turn on your road test](/blog/left-turns-road-test-ontario/).
 
 ## How many lessons do you need before the G2 test?
 
