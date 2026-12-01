@@ -42,6 +42,7 @@ llms.txt and llms-full.txt hand the facts to AI crawlers directly.
 The daily task takes the first unchecked topic, writes it, and ticks it off.
 Add new ideas anywhere. Search Console queries go to the top.
 
+- [x] How to choose the best driving school in Ajax (best driving school Ajax, from Search Console 2026-11-11)
 - [x] How much do driving lessons cost in Ontario (driving lessons cost Ontario)
 - [x] How to pass the G2 road test on the first try (how to pass G2 road test)
 - [x] Is the BDE course worth it (is BDE worth it Ontario)
