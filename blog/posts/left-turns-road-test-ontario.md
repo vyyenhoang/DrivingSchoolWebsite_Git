@@ -84,7 +84,7 @@ Watch the oncoming lane closest to you and the lanes beyond it. A large vehicle 
 
 Start in quiet residential areas, then work up to multi-lane intersections with advance greens and protected arrows. A good order is:
 
-1. Uncontrolled and stop-sign intersections in a quiet neighbourhood.
+1. Uncontrolled and stop-sign intersections in a quiet neighbourhood. Our guide to [four-way stops and right-of-way rules](/blog/four-way-stop-right-of-way-ontario/) explains who goes first.
 2. Traffic lights on two-lane roads.
 3. Multi-lane roads with left-turn lanes and advance greens.
 4. Busy plazas and two-way left-turn lanes.
