@@ -29,7 +29,7 @@ Ontario's Driver's Handbook describes a freeway entrance in two parts: the **ent
 
 1. **Signal left** so drivers in the right lane know you are coming.
 2. **Accelerate firmly.** The handbook says to use the acceleration lane to bring your speed up to the speed of traffic before merging. Merging at 70 km/h into traffic doing 100 km/h is one of the most common new driver mistakes.
-3. **Shoulder check again** right before you move over.
+3. **Shoulder check again** right before you move over. Our guide to [lane changes and blind spot checks](/blog/lane-changes-blind-spot-checks-road-test/) explains why the head turn matters.
 4. **Move over smoothly** into your gap, then cancel your signal.
 
 ### If there is no gap
