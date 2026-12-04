@@ -79,7 +79,7 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] How to make a safe left turn on your road test (left turn road test Ontario)
 - [x] Four-way stops and right-of-way rules in Ontario (four way stop rules Ontario, who goes first)
 - [x] Lane changes and blind spot checks on your road test (shoulder check road test Ontario)
-- [ ] Night driving tips for new drivers in Ontario (night driving tips new drivers)
+- [x] Night driving tips for new drivers in Ontario (night driving tips new drivers)
 - [ ] Driving in the rain and fog: tips for new drivers (driving in rain tips)
 - [ ] School zones, school buses and community safety zones in Ontario (school bus rules Ontario)
 - [ ] Roundabouts in Durham Region: how to drive them (how to drive a roundabout Ontario)

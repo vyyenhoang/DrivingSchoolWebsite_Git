@@ -50,6 +50,8 @@ Winter tires are one of the best safety upgrades a new driver can make. Ontario 
 3. **Clear the whole car:** every window, your headlights and taillights, the mirrors and the roof. Roof snow can slide onto your windshield when you brake.
 4. **Let the windows defog fully** so you can check your blind spots.
 
+Winter also means more driving in the dark, so read our [night driving tips for new drivers](/blog/night-driving-tips-new-drivers/) too.
+
 ## How do new drivers drive safely on snow and ice?
 
 ### Slow down and leave space
