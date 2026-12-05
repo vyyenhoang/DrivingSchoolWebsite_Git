@@ -96,7 +96,7 @@ Even if your road test is in daylight, night practice builds the scanning and sp
 
 ## Practise night driving with an instructor
 
-The best way to get comfortable in the dark is to practise with a calm, experienced driver beside you. Start on quiet, well lit streets you know, then move to busier roads and unlit stretches as your confidence grows. Winter evenings add slush and black ice, so our [winter driving tips](/blog/winter-driving-tips-new-drivers/) are worth reading too.
+The best way to get comfortable in the dark is to practise with a calm, experienced driver beside you. Start on quiet, well lit streets you know, then move to busier roads and unlit stretches as your confidence grows. Winter evenings add slush and black ice, so our [winter driving tips](/blog/winter-driving-tips-new-drivers/) are worth reading too. Rain and fog cut visibility even further at night; see our [rain and fog driving tips](/blog/driving-in-rain-and-fog-tips/).
 
 Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50. Call (437) 777-4494 to book.
 
