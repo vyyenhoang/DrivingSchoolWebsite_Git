@@ -510,7 +510,7 @@ function initPaymentInfo() {
   const etransfer = Boolean(CONFIG.etransferEmail);
   if (!online && !etransfer) return;
   const ways = [];
-  if (online) ways.push("online by credit card, debit card, Apple Pay or Google Pay");
+  if (online) ways.push("online by credit card, Visa Debit, Debit Mastercard, Apple Pay or Google Pay");
   if (etransfer) ways.push(`by Interac e-Transfer to ${CONFIG.etransferEmail}`);
   ways.push("in person at your first lesson");
   const note = $("#pay-note");
