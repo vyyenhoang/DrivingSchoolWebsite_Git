@@ -32,7 +32,7 @@ NAME = "Public Star Driving School"
 PHONE = "(437) 777-4494"
 PHONE_TEL = "+14377774494"
 EMAIL = "publicstardrivingschool@gmail.com"
-ADDRESS = "9 Graywardine Ln, Ajax, ON L1Z 0R9"
+ADDRESS = "200 Madison Ave, Apt 310, Toronto, ON M4V 0A7"
 CITIES = ["Scarborough", "North York", "Pickering", "Ajax", "Whitby", "Oshawa"]
 TEST_CENTRES = ["Metro East (Scarborough)", "Port Union (Scarborough)", "Downsview (North York)", "Oshawa"]
 HST = 0.13
@@ -260,7 +260,7 @@ def footer():
         <h4>Contact</h4>
         <p><a href="tel:{PHONE_TEL}">{PHONE}</a></p>
         <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
-        <p>9 Graywardine Ln<br />Ajax, ON L1Z 0R9</p>
+        <p>200 Madison Ave, Apt 310<br />Toronto, ON M4V 0A7</p>
         <p>Open 7 days a week, 8am to 9pm</p>
       </div>
       <div>
