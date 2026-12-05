@@ -31,7 +31,8 @@ You can also run it by hand: open Claude in this folder and say
 - Link to at least two other guides (`/blog/<slug>/`) and mention the cities we
   serve where it fits naturally. Then add a link back to the new guide from one
   older guide where it fits.
-- Use prices only from `PRICING` in `script.js` (total = price x 1.13).
+- Use prices only from `PRICING` in `script.js`. Prices are the full amount: no
+  HST is charged, so never write "+ HST" or an HST total.
 - **Facts:** only state Ontario rules and DriveTest fees you can confirm on
   ontario.ca or drivetest.ca today. If unsure, leave it out or tell readers to
   check drivetest.ca. Never invent pass rates, statistics, reviews or quotes.

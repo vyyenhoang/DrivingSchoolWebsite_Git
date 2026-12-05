@@ -4,7 +4,7 @@ seo_title: Driving Lessons in North York, Toronto | Public Star
 description: How driving lessons in North York work, from quiet Willowdale streets to Highway 401, which licence you need, how many hours to plan and current lesson prices.
 date: 2026-11-12
 keywords: driving lessons North York, driving school North York, North York driving instructor, G2 lessons North York, BDE course North York
-answer: Driving lessons in North York are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to Yonge Street, Sheppard Avenue and Highway 401. At Public Star, a single G2 lesson is $50 + HST ($56.50), a G lesson is $60 + HST ($67.80), and the G2 5 hours plus road test bundle is $330 + HST ($372.90), including a warm-up and our car on test day.
+answer: Driving lessons in North York are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to Yonge Street, Sheppard Avenue and Highway 401. At Public Star, a single G2 lesson is $50, a G lesson is $60, and the G2 5 hours plus road test bundle is $330, including a warm-up and our car on test day.
 ---
 
 North York is the busiest of the six cities our instructors teach in. It has some of the heaviest traffic in Ontario, a stretch of Highway 401 that many new drivers find intimidating, and plenty of quiet side streets where you can learn the basics first. This guide explains how lessons in North York work, which roads help you prepare for your road test and what it all costs.
@@ -81,20 +81,20 @@ For the signs that you are ready to book, read [how many driving lessons you nee
 
 ## How much do driving lessons cost in North York?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| G 5 hours + road test | $400 + HST ($452.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| G 5 hours + road test | $400 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The road test fee itself is paid to DriveTest and is not included; check the current amount on [drivetest.ca](https://drivetest.ca/tests/fees/). For every package, see our [driving lesson price guide](/blog/driving-lessons-cost-ontario/).
 

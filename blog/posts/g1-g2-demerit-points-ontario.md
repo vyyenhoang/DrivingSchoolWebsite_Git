@@ -110,7 +110,7 @@ Most demerit points come from a handful of habits. These are the ones we work on
 
 ## Can a driving lesson help?
 
-A refresher lesson is a simple way to catch habits that lead to tickets before they cost you points or your licence. Our G2 lessons are $50 + HST ($56.50) for one hour, and our 5 hours + road test package is $330 + HST ($372.90). If you are getting ready for your test, read [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/) and our list of [G2 road test automatic fails](/blog/g2-road-test-automatic-fails/).
+A refresher lesson is a simple way to catch habits that lead to tickets before they cost you points or your licence. Our G2 lessons are $50 for one hour, and our 5 hours + road test package is $330. If you are getting ready for your test, read [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/) and our list of [G2 road test automatic fails](/blog/g2-road-test-automatic-fails/).
 
 ## Frequently asked questions
 

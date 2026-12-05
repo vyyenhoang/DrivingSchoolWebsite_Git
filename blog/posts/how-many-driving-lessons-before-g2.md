@@ -72,16 +72,16 @@ A good plan for most drivers looks like this:
 
 ## How much do G2 lessons cost?
 
-These are our current G2 prices. HST is 13%, and the total is shown in brackets.
+These are our current G2 prices.
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 The road test packages include a warm-up before your test and the use of our instructor's car for the test itself, so you do not need to worry about a family car failing the vehicle check. The DriveTest road test fee is separate and paid to DriveTest. Check the current amount on [drivetest.ca](https://drivetest.ca/tests/fees/).
 
@@ -89,9 +89,9 @@ If you want the 8 month option, our BDE packages are:
 
 | BDE package | Price |
 | --- | --- |
-| Basic | $499 + HST ($563.87) |
-| Premium | $649 + HST ($733.37) |
-| Advanced | $799 + HST ($902.87) |
+| Basic | $499 |
+| Premium | $649 |
+| Advanced | $799 |
 
 For a full breakdown, see our [driving lesson price guide](/blog/driving-lessons-cost-ontario/).
 

@@ -25,7 +25,7 @@ all generated from it, so you only change numbers in one place.
 - `g2`: G2 hourly lessons and hours + road test bundles
 - `g`: G hourly lessons and hours + road test bundles
 
-Prices are entered **before HST**. Every price on the site shows "+ HST" and the 13% HST total, calculated automatically.
+Prices are the full amount the student pays. No HST is charged, so the site shows the price on its own.
 
 ## Reviews
 
@@ -110,8 +110,8 @@ with no monthly fee.
    account that should receive payouts. Square verifies the business before payouts start.
 2. Go to **Payment links > Create link**. Choose a fixed amount ("Collect a payment" or
    "Sell an item").
-3. Use the item name and the **Price to charge** from the table below. The prices include
-   13% HST, so don't add tax on top in Square.
+3. Use the item name and the **Price** from the table below. No HST is charged, so don't
+   add tax in Square.
 4. In the link's settings, set the **redirect URL after payment** to
    `https://publicstardrivingschool.com/?paid=1`. Students then come back to the site and
    see a "Payment received" message.
@@ -123,8 +123,8 @@ with no monthly fee.
 
 1. Create an account at https://dashboard.stripe.com/register and activate it with the
    business and bank details.
-2. Go to **Payment Links > New**. Add a product with the item name and the **Price to
-   charge** from the table below, as a one-time price in CAD.
+2. Go to **Payment Links > New**. Add a product with the item name and the **Price** from
+   the table below, as a one-time price in CAD.
 3. Under **After payment**, choose **Don't show confirmation page** and redirect to
    `https://publicstardrivingschool.com/?paid=1`.
 4. Create the link and copy it (it starts with `https://buy.stripe.com/`) into that
@@ -132,22 +132,22 @@ with no monthly fee.
 
 ### Packages and prices
 
-| Item name to use | Price before HST | Price to charge (HST included) | Where the link goes in `script.js` |
-| --- | --- | --- | --- |
-| BDE Basic course | $499.00 | $563.87 | `PRICING.bde (Basic)` |
-| BDE Premium course | $649.00 | $733.37 | `PRICING.bde (Premium)` |
-| BDE Advanced course | $799.00 | $902.87 | `PRICING.bde (Advanced)` |
-| G2 1 hour lesson | $50.00 | $56.50 | `PRICING.g2 (1 hour lesson)` |
-| G2 2 hours + road test | $200.00 | $226.00 | `PRICING.g2 (2 hours + road test)` |
-| G2 3 hours + road test | $250.00 | $282.50 | `PRICING.g2 (3 hours + road test)` |
-| G2 4 hours + road test | $300.00 | $339.00 | `PRICING.g2 (4 hours + road test)` |
-| G2 5 hours + road test | $330.00 | $372.90 | `PRICING.g2 (5 hours + road test)` |
-| G2 10 hours + road test | $550.00 | $621.50 | `PRICING.g2 (10 hours + road test)` |
-| G 1 hour lesson | $60.00 | $67.80 | `PRICING.g (1 hour lesson)` |
-| G 2 hours + road test | $250.00 | $282.50 | `PRICING.g (2 hours + road test)` |
-| G 3 hours + road test | $300.00 | $339.00 | `PRICING.g (3 hours + road test)` |
-| G 4 hours + road test | $360.00 | $406.80 | `PRICING.g (4 hours + road test)` |
-| G 5 hours + road test | $400.00 | $452.00 | `PRICING.g (5 hours + road test)` |
+| Item name to use | Price | Where the link goes in `script.js` |
+| --- | --- | --- |
+| BDE Basic course | $499.00 | `PRICING.bde (Basic)` |
+| BDE Premium course | $649.00 | `PRICING.bde (Premium)` |
+| BDE Advanced course | $799.00 | `PRICING.bde (Advanced)` |
+| G2 1 hour lesson | $50.00 | `PRICING.g2 (1 hour lesson)` |
+| G2 2 hours + road test | $200.00 | `PRICING.g2 (2 hours + road test)` |
+| G2 3 hours + road test | $250.00 | `PRICING.g2 (3 hours + road test)` |
+| G2 4 hours + road test | $300.00 | `PRICING.g2 (4 hours + road test)` |
+| G2 5 hours + road test | $330.00 | `PRICING.g2 (5 hours + road test)` |
+| G2 10 hours + road test | $550.00 | `PRICING.g2 (10 hours + road test)` |
+| G 1 hour lesson | $60.00 | `PRICING.g (1 hour lesson)` |
+| G 2 hours + road test | $250.00 | `PRICING.g (2 hours + road test)` |
+| G 3 hours + road test | $300.00 | `PRICING.g (3 hours + road test)` |
+| G 4 hours + road test | $360.00 | `PRICING.g (4 hours + road test)` |
+| G 5 hours + road test | $400.00 | `PRICING.g (5 hours + road test)` |
 
 ### Interac e-Transfer (optional)
 

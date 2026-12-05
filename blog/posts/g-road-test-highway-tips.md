@@ -89,13 +89,13 @@ Arrive at least 30 minutes early. Only you and the examiner may be in the car, s
 
 Many G2 drivers rarely drive on the 401 or the 407, so a few lessons focused on merging, lane changes at speed and exits make a big difference. Our instructors take students on the highways and expressways around the Metro East, Port Union and Oshawa DriveTest centres, with free pick-up across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa.
 
-| Public Star G package | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 2 hours + road test | $250 + HST | $282.50 |
-| 3 hours + road test | $300 + HST | $339.00 |
-| 4 hours + road test | $360 + HST | $406.80 |
-| 5 hours + road test | $400 + HST | $452.00 |
+| Public Star G package | Price |
+| --- | --- |
+| 1 hour G lesson | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
 Every hours plus road test bundle includes the use of the instructor's car on test day and a warm-up drive first. See our full [driving lesson price guide](/blog/driving-lessons-cost-ontario/) to compare G2, G and BDE options.
 

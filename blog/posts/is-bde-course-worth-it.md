@@ -4,7 +4,7 @@ seo_title: Is the BDE Course Worth It in Ontario? (2026) | Public Star
 description: What the MTO-approved Beginner Driver Education course costs, what it includes, how it shortens your G1 wait to 8 months, and when it is worth paying for.
 date: 2026-10-30
 keywords: is BDE worth it Ontario, BDE course cost, beginner driver education Ontario, BDE insurance discount, G1 8 months BDE, MTO approved driving course Ajax
-answer: For most new drivers, yes. An MTO-approved BDE course lets you take your G2 road test after 8 months with a G1 instead of 12, many insurers offer a discount to BDE graduates, and you get at least 10 hours of professional in-car training. At Public Star, BDE starts at $499 + HST ($563.87).
+answer: For most new drivers, yes. An MTO-approved BDE course lets you take your G2 road test after 8 months with a G1 instead of 12, many insurers offer a discount to BDE graduates, and you get at least 10 hours of professional in-car training. At Public Star, BDE starts at $499.
 ---
 
 Beginner Driver Education, or BDE, is the Ministry of Transportation approved course for new drivers in Ontario. It is not required to get your licence, so the real question is whether the time it saves and the training you get are worth the price. Here is how to decide.
@@ -35,11 +35,11 @@ Ten hours with a professional instructor builds correct habits before bad ones f
 
 ## What BDE costs at Public Star
 
-| Package | Price before HST | Total with 13% HST | What you get |
-| --- | --- | --- | --- |
-| Basic | $499 | $563.87 | Full BDE, 10 hours in-car, certificate processing |
-| Premium | $649 | $733.37 | 11 hours in-car, our car for your G2 test, test booking help |
-| Advanced | $799 | $902.87 | 15 hours in-car, our car for your G2 test, test booking help |
+| Package | Price | What you get |
+| --- | --- | --- |
+| Basic | $499 | Full BDE, 10 hours in-car, certificate processing |
+| Premium | $649 | 11 hours in-car, our car for your G2 test, test booking help |
+| Advanced | $799 | 15 hours in-car, our car for your G2 test, test booking help |
 
 All packages include free pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. See [all our lesson prices](/blog/driving-lessons-cost-ontario/) for single lessons and road test bundles.
 

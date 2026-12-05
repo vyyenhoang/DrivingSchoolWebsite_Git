@@ -4,7 +4,7 @@ seo_title: G1 to G Licence Timeline and Costs in Ontario | Public Star
 description: How long it takes to go from G1 to a full G licence in Ontario, the 8 and 12 month waits, the 5 year limit, the rules at each stage and what lessons cost.
 date: 2026-11-06
 keywords: G1 to G timeline Ontario, how long does it take to get a G licence in Ontario, G1 to G2 wait time, G2 to G wait time, Ontario graduated licensing timeline, G licence cost Ontario
-answer: In Ontario you hold your G1 for 12 months, or 8 months if you finish a government-approved driver education course, then hold your G2 for 12 months before the G road test. That makes the minimum 20 months with a course or 24 months without, and Ontario says most people take about 20 months. You have up to five years to finish, or you start over. Lessons are optional, and with us G2 lessons start at $50 + HST ($56.50) an hour, while DriveTest's own test and licence fees are listed on drivetest.ca.
+answer: In Ontario you hold your G1 for 12 months, or 8 months if you finish a government-approved driver education course, then hold your G2 for 12 months before the G road test. That makes the minimum 20 months with a course or 24 months without, and Ontario says most people take about 20 months. You have up to five years to finish, or you start over. Lessons are optional, and with us G2 lessons start at $50 an hour, while DriveTest's own test and licence fees are listed on drivetest.ca.
 ---
 
 Getting a full G licence in Ontario is a two-step process, and the waiting periods matter more than anything else when you plan it. This guide lays out the timeline from your first G1 to your full G, what you can and cannot do at each stage, and what the process can cost. It is written for new drivers in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, but the rules are the same everywhere in Ontario.
@@ -47,9 +47,9 @@ Our BDE packages:
 
 | BDE package | Price |
 | --- | --- |
-| Basic | $499 + HST ($563.87) |
-| Premium | $649 + HST ($733.37) |
-| Advanced | $799 + HST ($902.87) |
+| Basic | $499 |
+| Premium | $649 |
+| Advanced | $799 |
 
 For a closer look at the trade-offs, read [is the BDE course worth it](/blog/is-bde-course-worth-it/).
 
@@ -78,22 +78,22 @@ If you do want lessons or our car for test day, here are our current G2 and G pr
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson | $60 + HST ($67.80) |
-| 2 hours + road test | $250 + HST ($282.50) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 4 hours + road test | $360 + HST ($406.80) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
-For example, a student who takes our Premium BDE course and later a 3 hours + road test G package would pay $733.37 + $339.00 = $1,072.37 with us, plus DriveTest's own fees. Our [driving lesson price guide](/blog/driving-lessons-cost-ontario/) compares more options.
+For example, a student who takes our Premium BDE course and later a 3 hours + road test G package would pay $649 + $300 = $949 with us, plus DriveTest's own fees. Our [driving lesson price guide](/blog/driving-lessons-cost-ontario/) compares more options.
 
 ## Tips for keeping your timeline on track
 

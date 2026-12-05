@@ -94,15 +94,15 @@ Forcing another driver to brake or swerve because you did not see them is the ki
 
 Say each step out loud during practice drives: "mirror, shoulder, signal, check, move." Start on quiet multi-lane roads, then move to busier streets and finally the highway once you have your G2.
 
-Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area, and a lesson can focus entirely on lane changes and observation. Current prices (HST is 13%):
+Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area, and a lesson can focus entirely on lane changes and observation. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
+| G2 1 hour lesson | $50 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
 
 See every package in our [driving lesson price guide](/blog/driving-lessons-cost-ontario/), or read the full guide on [how to pass the G2 road test](/blog/how-to-pass-g2-road-test/).
 

@@ -75,7 +75,7 @@ The handbook also reminds you that driving aids such as back cameras, automatic 
 
 Public Star Driving School helps students in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa get ready for a G2 retest. Bring your examiner's report to your first lesson and we will build the session around the exact mistakes on it.
 
-Our G2 lessons are $50 + HST ($56.50) for one hour. If you want our car and instructor on test day too, our 2 hours + road test package is $200 + HST ($226.00), and our most popular 5 hours + road test package is $330 + HST ($372.90). These prices are separate from DriveTest's retest fee. If you are not sure how much practice you need, read [how many driving lessons you need before your G2](/blog/how-many-driving-lessons-before-g2/) and [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/).
+Our G2 lessons are $50 for one hour. If you want our car and instructor on test day too, our 2 hours + road test package is $200, and our most popular 5 hours + road test package is $330. These prices are separate from DriveTest's retest fee. If you are not sure how much practice you need, read [how many driving lessons you need before your G2](/blog/how-many-driving-lessons-before-g2/) and [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/).
 
 ## Frequently asked questions
 

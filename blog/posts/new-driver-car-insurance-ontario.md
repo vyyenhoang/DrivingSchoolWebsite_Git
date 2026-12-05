@@ -81,7 +81,7 @@ Also pay your premium on time. FSRA warns that having a policy cancelled for non
 
 ## How driving lessons fit in
 
-Lessons will not set your insurance price, but they help in two ways: a recognized course can qualify you for a discount, and good habits help you keep the clean record that brings your premium down over time. Our BDE packages start at $499 + HST ($563.87), with online theory and one-on-one in-car lessons, and single G2 lessons are $50 + HST ($56.50) an hour. We also teach the [defensive driving skills](/blog/defensive-driving-tips-ontario/) that help you avoid the at-fault collisions insurers watch for. Check the [G1 to G licence timeline](/blog/g1-to-g-licence-timeline-ontario/) to plan when each discount could apply.
+Lessons will not set your insurance price, but they help in two ways: a recognized course can qualify you for a discount, and good habits help you keep the clean record that brings your premium down over time. Our BDE packages start at $499, with online theory and one-on-one in-car lessons, and single G2 lessons are $50 an hour. We also teach the [defensive driving skills](/blog/defensive-driving-tips-ontario/) that help you avoid the at-fault collisions insurers watch for. Check the [G1 to G licence timeline](/blog/g1-to-g-licence-timeline-ontario/) to plan when each discount could apply.
 
 ## Frequently asked questions
 

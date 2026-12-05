@@ -4,7 +4,7 @@ seo_title: Car Rental for Your Road Test in Ontario | Public Star
 description: Renting a car for your G2 or G road test in Ontario? What the car must meet, why a driving school car is usually the safest choice, and what it costs.
 date: 2026-11-07
 keywords: car rental for road test Ontario, road test car rental, driving school car for road test, rent a car for G2 test, rent a car for G test, road test car rental Scarborough
-answer: Yes, you can use a rented or driving school car for your Ontario road test, as long as it is in proper working condition, plated and insured, because Ontario's handbook says you must bring a vehicle that meets those standards. If the car fails the examiner's check, the test is declared out-of-order and you lose 50% of your road test fee. At Public Star, our G2 packages with our car for the test start at $200 + HST ($226.00), including lesson time and a warm-up drive.
+answer: Yes, you can use a rented or driving school car for your Ontario road test, as long as it is in proper working condition, plated and insured, because Ontario's handbook says you must bring a vehicle that meets those standards. If the car fails the examiner's check, the test is declared out-of-order and you lose 50% of your road test fee. At Public Star, our G2 packages with our car for the test start at $200, including lesson time and a warm-up drive.
 ---
 
 You booked your road test, and now you need a car. Maybe the family car is not available, has a warning light on, or you just do not want to test in an unfamiliar vehicle. This guide covers what Ontario requires from the car, what happens if it is not ready, your options, and what a driving school car costs in Scarborough and Durham Region.
@@ -73,24 +73,24 @@ If you are not sure how much practice you need before the test, read [how many d
 
 ## How much does a road test car cost?
 
-Every "road test" package below includes our car for the test plus the lesson hours listed. Prices are before and after 13% HST.
+Every "road test" package below includes our car for the test plus the lesson hours listed.
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson (no road test car) | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson (no road test car) | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson (no road test car) | $60 + HST ($67.80) |
-| 2 hours + road test | $250 + HST ($282.50) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 4 hours + road test | $360 + HST ($406.80) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson (no road test car) | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
 Our Premium and Advanced BDE packages also include our car for your G2 road test. DriveTest's own road test fee is separate and is paid to DriveTest, not to us. Check the current amount on the [DriveTest fee list](https://drivetest.ca/tests/fees/) when you book.
 
@@ -125,4 +125,4 @@ No. Ontario's handbook says electronic aids such as back cameras, automatic para
 
 ### How much is a road test car rental at Public Star?
 
-Our G2 packages with our car for the test start at $200 + HST ($226.00) for 2 hours plus the road test. G packages start at $250 + HST ($282.50).
+Our G2 packages with our car for the test start at $200 for 2 hours plus the road test. G packages start at $250.

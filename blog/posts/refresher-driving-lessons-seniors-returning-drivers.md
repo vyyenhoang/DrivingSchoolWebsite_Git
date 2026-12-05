@@ -4,7 +4,7 @@ seo_title: Refresher Driving Lessons for Seniors | Public Star
 description: Refresher driving lessons for seniors and returning drivers in Scarborough and Durham, plus Ontario's 80+ licence renewal and expired licence rules.
 date: 2026-11-26
 keywords: refresher driving lessons Scarborough, senior driving lessons Ontario, returning driver lessons, senior driver licence renewal Ontario, expired licence Ontario, driving lessons for older drivers
-answer: Refresher lessons help seniors and returning drivers rebuild confidence and update old habits, and at Public Star a one hour G lesson is $60 + HST ($67.80) with free pick-up. In Ontario, drivers 80 and over renew every 2 years with a vision test and a 5 minute screening exercise, and some are asked to pass a road test. If your full licence has been expired 1 to 3 years you need a vision test; from 3 to 10 years you also need a written test and two road tests.
+answer: Refresher lessons help seniors and returning drivers rebuild confidence and update old habits, and at Public Star a one hour G lesson is $60 with free pick-up. In Ontario, drivers 80 and over renew every 2 years with a vision test and a 5 minute screening exercise, and some are asked to pass a road test. If your full licence has been expired 1 to 3 years you need a vision test; from 3 to 10 years you also need a written test and two road tests.
 ---
 
 Maybe you have not driven since you moved to Canada years ago. Maybe a spouse always did the driving, or you are heading into your 80+ licence renewal and want to feel sure of yourself. Whatever the reason, a few refresher lessons are one of the easiest ways to get comfortable behind the wheel again.
@@ -74,12 +74,12 @@ Many drivers also like to review [defensive driving tips](/blog/defensive-drivin
 
 We offer patient, one-on-one refresher lessons across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, with free pick-up and drop-off at your home.
 
-| Lesson | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 1 hour G2 lesson | $50 + HST | $56.50 |
-| 3 hours + G road test | $300 + HST | $339.00 |
-| 5 hours + G2 road test | $330 + HST | $372.90 |
+| Lesson | Price |
+| --- | --- |
+| 1 hour G lesson | $60 |
+| 1 hour G2 lesson | $50 |
+| 3 hours + G road test | $300 |
+| 5 hours + G2 road test | $330 |
 
 If you have a full G licence, the G lesson is the right fit. If you are retaking tests after a long expiry, the road test packages include practice and our car for test day. See the [driving lesson price guide](/blog/driving-lessons-cost-ontario/) for every package.
 

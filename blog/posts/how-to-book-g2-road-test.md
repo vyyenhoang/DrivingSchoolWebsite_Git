@@ -88,7 +88,7 @@ DriveTest says its full time centres aim to have road tests available within 42 
 
 Once you have a date, plan your lessons backward from it. A few focused lessons in the weeks before the test help more than one long session the night before. Our guide on [how many driving lessons you need before your G2](/blog/how-many-driving-lessons-before-g2/) helps you decide, and [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/) covers what examiners look for.
 
-Public Star students in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa can add our car and instructor to their test day. Our G2 packages with a road test start at $200 + HST ($226.00) for 2 hours of lessons plus the test, and the most popular package is 5 hours + road test for $330 + HST ($372.90). These are separate from DriveTest's fee. Tell us your booked date and centre, and we will schedule your warm up lesson in the same car you will test in.
+Public Star students in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa can add our car and instructor to their test day. Our G2 packages with a road test start at $200 for 2 hours of lessons plus the test, and the most popular package is 5 hours + road test for $330. These are separate from DriveTest's fee. Tell us your booked date and centre, and we will schedule your warm up lesson in the same car you will test in.
 
 ## Frequently asked questions
 

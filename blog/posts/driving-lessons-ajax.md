@@ -4,7 +4,7 @@ seo_title: Driving Lessons in Ajax, Ontario | Public Star
 description: What driving lessons in Ajax look like, from your first assessment to test day, plus local practice roads, nearby DriveTest centres and current lesson prices.
 date: 2026-11-08
 keywords: driving lessons Ajax, driving school Ajax, Ajax driving instructor, G2 lessons Ajax, BDE course Ajax
-answer: Driving lessons in Ajax are one-on-one sessions with a certified instructor who picks you up from home, school or work, starting with an assessment and moving on to the skills on your road test. At Public Star, a single G2 lesson is $50 + HST ($56.50) and a G lesson is $60 + HST ($67.80), and hours plus road test bundles include a warm-up and the use of our car on test day.
+answer: Driving lessons in Ajax are one-on-one sessions with a certified instructor who picks you up from home, school or work, starting with an assessment and moving on to the skills on your road test. At Public Star, a single G2 lesson is $50 and a G lesson is $60, and hours plus road test bundles include a warm-up and the use of our car on test day.
 ---
 
 Public Star Driving School is based in Ajax, so this is the town our instructors know best. If you are a new driver here, or you are getting ready for your G2 or G road test, this guide explains what a lesson actually looks like, which local roads are worth practising on, where Ajax drivers usually take their road test, and what it costs.
@@ -68,18 +68,18 @@ Our guide on [how many driving lessons you need before your G2](/blog/how-many-d
 
 ## How much do driving lessons cost in Ajax?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The DriveTest road test fee is separate and paid to DriveTest; check the current amount on [drivetest.ca](https://drivetest.ca/tests/fees/). For every package, see our [driving lesson price guide](/blog/driving-lessons-cost-ontario/).
 

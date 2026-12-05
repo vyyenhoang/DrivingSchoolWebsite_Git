@@ -94,12 +94,12 @@ Examiners on the G2 and G tests score observation, space and signalling througho
 
 Our Ontario certified instructors build these habits into every lesson, on the residential streets, busy intersections and highways around Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. Pick-up and drop-off are free.
 
-| Lesson | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G2 lesson | $50 + HST | $56.50 |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 5 hours + G2 road test | $330 + HST | $372.90 |
-| 3 hours + G road test | $300 + HST | $339.00 |
+| Lesson | Price |
+| --- | --- |
+| 1 hour G2 lesson | $50 |
+| 1 hour G lesson | $60 |
+| 5 hours + G2 road test | $330 |
+| 3 hours + G road test | $300 |
 
 Our BDE packages also include defensive driving and intersection techniques. See the [driving lesson price guide](/blog/driving-lessons-cost-ontario/) for every option.
 

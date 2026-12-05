@@ -84,17 +84,17 @@ Our instructors teach around Oshawa and the rest of Durham Region every week. Wi
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson | $60 + HST ($67.80) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson | $60 |
+| 3 hours + road test | $300 |
+| 5 hours + road test | $400 |
 
 See every option in our [driving lesson price guide](/blog/driving-lessons-cost-ontario/).
 

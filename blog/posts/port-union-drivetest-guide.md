@@ -81,15 +81,15 @@ The examiner gives you a full report at the end of the test and explains any mis
 
 ## Road test packages for Port Union
 
-Our road test packages include our instructor's car for the test, a warm-up drive first, and pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. Prices are before and after 13% HST:
+Our road test packages include our instructor's car for the test, a warm-up drive first, and pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2: 2 hours + road test | $200 + HST ($226.00) |
-| G2: 3 hours + road test | $250 + HST ($282.50) |
-| G2: 5 hours + road test | $330 + HST ($372.90) |
-| G: 2 hours + road test | $250 + HST ($282.50) |
-| G: 3 hours + road test | $300 + HST ($339.00) |
+| G2: 2 hours + road test | $200 |
+| G2: 3 hours + road test | $250 |
+| G2: 5 hours + road test | $330 |
+| G: 2 hours + road test | $250 |
+| G: 3 hours + road test | $300 |
 
 The DriveTest road test fee is separate and paid to DriveTest. For every package, see our [driving lesson cost guide](/blog/driving-lessons-cost-ontario/), and for general tips read [how to pass your G2 road test on the first try](/blog/how-to-pass-g2-road-test/).
 

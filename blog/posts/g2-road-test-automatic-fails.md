@@ -93,12 +93,12 @@ The simplest way to avoid both kinds of problem is to prepare with an instructor
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 During those lessons, your instructor drives the roads around your DriveTest centre and points out the exact moments where students tend to roll a stop or miss a shoulder check. See our [driving lesson price guide](/blog/driving-lessons-cost-ontario/) for the full list of options, or our [G2 vs G road test guide](/blog/g2-vs-g-road-test/) to see what comes after you pass.
 

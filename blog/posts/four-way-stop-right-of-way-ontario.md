@@ -84,14 +84,14 @@ If you want the full picture of what examiners look for, read [how to pass the G
 
 ## Practise intersections with an instructor
 
-Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area. A lesson can focus on all-way stops, uncontrolled intersections and busy plazas until the rules feel automatic. Current prices (HST is 13%):
+Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area. A lesson can focus on all-way stops, uncontrolled intersections and busy plazas until the rules feel automatic. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 2 hours + road test | $200 + HST ($226.00) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
+| G2 1 hour lesson | $50 |
+| G2 2 hours + road test | $200 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
 
 See every package in our [driving lesson price guide](/blog/driving-lessons-cost-ontario/).
 

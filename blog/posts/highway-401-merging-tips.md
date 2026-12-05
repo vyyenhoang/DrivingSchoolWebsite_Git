@@ -90,12 +90,12 @@ If you are working toward your full G, highway driving is the heart of the test.
 
 Our instructors practise 401 merges, collector to express transfers and exits with students across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, with free pick-up and drop-off. G1 students can practise on the highway legally in our lesson cars because our instructors are Ontario certified.
 
-| Lesson | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G2 lesson | $50 + HST | $56.50 |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 5 hours + G2 road test | $330 + HST | $372.90 |
-| 3 hours + G road test | $300 + HST | $339.00 |
+| Lesson | Price |
+| --- | --- |
+| 1 hour G2 lesson | $50 |
+| 1 hour G lesson | $60 |
+| 5 hours + G2 road test | $330 |
+| 3 hours + G road test | $300 |
 
 See our full [driving lesson price guide](/blog/driving-lessons-cost-ontario/) for every package.
 

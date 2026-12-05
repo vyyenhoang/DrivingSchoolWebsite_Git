@@ -85,11 +85,11 @@ Our instructors practise parallel parking on the same kinds of residential stree
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 For the full test day plan, read our guide on [how to pass the G2 road test](/blog/how-to-pass-g2-road-test/).
 

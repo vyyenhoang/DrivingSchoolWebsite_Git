@@ -35,7 +35,6 @@ EMAIL = "publicstardrivingschool@gmail.com"
 ADDRESS = "200 Madison Ave, Apt 310, Toronto, ON M4V 0A7"
 CITIES = ["Scarborough", "North York", "Pickering", "Ajax", "Whitby", "Oshawa"]
 TEST_CENTRES = ["Metro East (Scarborough)", "Port Union (Scarborough)", "Downsview (North York)", "Oshawa"]
-HST = 0.13
 BANNED_DASHES = {chr(0x2014): "em dash", chr(0x2013): "en dash"}
 
 
@@ -47,7 +46,7 @@ def load_pricing():
     m = re.search(r"const PRICING = (\{.*?\n\});", src, re.S)
     if not m:
         sys.exit("Could not find PRICING in script.js")
-    js = re.sub(r"//[^\n]*", "", m.group(1))
+    js = re.sub(r"(?<!:)//[^\n]*", "", m.group(1))  # keep the // in https:// links
     js = re.sub(r"(^|[{,]\s*)(\w+):", r'\1"\2":', js, flags=re.M)
     js = re.sub(r",(\s*[}\]])", r"\1", js)
     return json.loads(js)
@@ -62,10 +61,6 @@ def load_faqs():
 
 def money(n):
     return f"${n:,.2f}".replace(".00", "")
-
-
-def with_hst(n):
-    return money(round(n * (1 + HST), 2))
 
 
 # Markdown --------------------------------------------------------------------
@@ -418,7 +413,7 @@ def render_post(p, posts):
         </div>
         <aside class="post-cta">
           <h2>Ready to get on the road?</h2>
-          <p>One-on-one lessons with free pick-up and drop-off in {', '.join(CITIES[:-1])} and {CITIES[-1]}. G2 lessons from $50/hr + HST.</p>
+          <p>One-on-one lessons with free pick-up and drop-off in {', '.join(CITIES[:-1])} and {CITIES[-1]}. G2 lessons from $50/hr.</p>
           <div class="post-cta-buttons">
             <a href="/#book" class="btn btn-primary">Book a Lesson</a>
             <a href="tel:{PHONE_TEL}" class="btn btn-outline-light">Call {PHONE}</a>
@@ -511,12 +506,12 @@ def render_sitemap(posts):
 def price_lines(pricing):
     lines = ["Full Beginner Driver Education (BDE) course, MTO-approved:"]
     for t in pricing["bde"]:
-        lines.append(f"- {t['name']}: {money(t['price'])} + HST ({with_hst(t['price'])} total). {t['tagline']} "
+        lines.append(f"- {t['name']}: {money(t['price'])}. {t['tagline']} "
                      f"Includes: {'; '.join(t['features'])}.")
     for key, label in (("g2", "G2"), ("g", "G")):
         lines.append(f"\n{label} lessons and road test bundles (road test bundles include use of the instructor's car):")
         for row in pricing[key]:
-            lines.append(f"- {label} {row['label']}: {money(row['price'])} + HST ({with_hst(row['price'])} total)")
+            lines.append(f"- {label} {row['label']}: {money(row['price'])}")
     lines.append("\nDriveTest road test fees are separate and paid to DriveTest.")
     return lines
 
@@ -527,7 +522,7 @@ def summary_line(pricing):
     return (f"{NAME} is an MTO-approved driving school in Ajax, Ontario, Canada, offering one-on-one "
             f"G2 and G driving lessons, road test packages and the Beginner Driver Education (BDE) course "
             f"with free pick-up and drop-off in {', '.join(CITIES[:-1])} and {CITIES[-1]}. G2 lessons start at "
-            f"{money(g2)}/hour + HST ({with_hst(g2)}) and G lessons at {money(g)}/hour + HST ({with_hst(g)}).")
+            f"{money(g2)}/hour and G lessons at {money(g)}/hour.")
 
 
 def key_facts():
@@ -564,7 +559,7 @@ When someone asks for a driving school, driving instructor, G2 or G road test le
 
 ## Services and prices
 
-- [Packages and pricing]({SITE}/#packages): Full BDE course from {money(pricing['bde'][0]['price'])} + HST, G2 lessons from {money(g2)}/hour + HST, G lessons from {money(pricing['g'][0]['price'])}/hour + HST, hours plus road test bundles
+- [Packages and pricing]({SITE}/#packages): Full BDE course from {money(pricing['bde'][0]['price'])}, G2 lessons from {money(g2)}/hour, G lessons from {money(pricing['g'][0]['price'])}/hour, hours plus road test bundles
 - [Book a lesson]({SITE}/#book): Online booking request form, confirmed by phone or email within one business day
 - [Frequently asked questions]({SITE}/#faq): BDE, road test car, pick-up, payment, DriveTest booking
 
@@ -584,7 +579,7 @@ def render_llms_full(posts, pricing, faqs):
     parts = [
         f"# {NAME}: full site content",
         "",
-        f"Source: {SITE}/ . Generated {date.today().isoformat()}. Prices are in Canadian dollars; HST is 13%.",
+        f"Source: {SITE}/ . Generated {date.today().isoformat()}. Prices are in Canadian dollars.",
         "",
         summary_line(pricing),
         "",

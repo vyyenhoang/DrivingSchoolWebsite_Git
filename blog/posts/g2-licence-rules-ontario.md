@@ -104,7 +104,7 @@ You hold your G2 for at least 12 months before you can take the G road test. Ont
 - **Plan late-night trips.** If you are 19 or under, count passengers before you leave after midnight.
 - **Book a refresher before your G test.** A lesson or two helps you fix habits that crept in.
 
-If you want help, our G lessons start at $60 + HST ($67.80) an hour, and our 3 hours + road test G package is $300 + HST ($339.00), which includes our car for the test and a warm-up drive. Still waiting for your G2 test? Read [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/) and the [G2 automatic fails list](/blog/g2-road-test-automatic-fails/).
+If you want help, our G lessons start at $60 an hour, and our 3 hours + road test G package is $300, which includes our car for the test and a warm-up drive. Still waiting for your G2 test? Read [how to pass the G2 road test on the first try](/blog/how-to-pass-g2-road-test/) and the [G2 automatic fails list](/blog/g2-road-test-automatic-fails/).
 
 ## Frequently asked questions
 

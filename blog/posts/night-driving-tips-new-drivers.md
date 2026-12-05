@@ -98,7 +98,7 @@ Even if your road test is in daylight, night practice builds the scanning and sp
 
 The best way to get comfortable in the dark is to practise with a calm, experienced driver beside you. Start on quiet, well lit streets you know, then move to busier roads and unlit stretches as your confidence grows. Winter evenings add slush and black ice, so our [winter driving tips](/blog/winter-driving-tips-new-drivers/) are worth reading too.
 
-Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50 plus HST ($56.50 total). Call (437) 777-4494 to book.
+Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50. Call (437) 777-4494 to book.
 
 ## Frequently asked questions
 

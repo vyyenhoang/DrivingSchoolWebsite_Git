@@ -13,7 +13,6 @@ const CONFIG = {
   // 2. Web3Forms access key: emails go to the address the key was created with
   web3formsKey: "d1e0b834-c710-4da8-bdaa-271e9656a72f",
   // 3. Neither set: FormSubmit to bookingEmail
-  hst: 0.13,
   // Online payments: put each package's checkout link in its payLink below (Square,
   // Stripe or PayPal). Packages without a link simply show no Pay button.
   // Interac e-Transfer address to show students, or "" to hide it
@@ -24,7 +23,7 @@ const PRICING = {
   bde: [
     {
       name: "Basic",
-      payLink: "", // checkout link for this package (see README > Online payments)
+      payLink: "https://buy.stripe.com/00weV6c0V84gcwh7wN1440b", // checkout link for this package (see README > Online payments)
       price: 499,
       tagline: "Everything you need to earn your BDE certificate.",
       features: [
@@ -39,7 +38,7 @@ const PRICING = {
     },
     {
       name: "Premium",
-      payLink: "", // checkout link for this package (see README > Online payments)
+      payLink: "https://buy.stripe.com/cNi7sEfd7aco9k56sJ1440c", // checkout link for this package (see README > Online payments)
       price: 649,
       featured: true,
       badge: "Most Popular",
@@ -54,7 +53,7 @@ const PRICING = {
     },
     {
       name: "Advanced",
-      payLink: "", // checkout link for this package (see README > Online payments)
+      payLink: "https://buy.stripe.com/4gM00c5CxbgsdAl18p14407", // checkout link for this package (see README > Online payments)
       price: 799,
       tagline: "Maximum preparation for nervous or first-time drivers.",
       features: [
@@ -67,23 +66,23 @@ const PRICING = {
     },
   ],
 
-  // Individual G2 lessons and hours + road test bundles (before HST)
+  // Individual G2 lessons and hours + road test bundles
   g2: [
-    { label: "1 hour lesson", price: 50, roadTest: false, payLink: "" },
-    { label: "2 hours + road test", price: 200, roadTest: true, payLink: "" },
-    { label: "3 hours + road test", price: 250, roadTest: true, payLink: "" },
-    { label: "4 hours + road test", price: 300, roadTest: true, payLink: "" },
-    { label: "5 hours + road test", price: 330, roadTest: true, popular: true, payLink: "" },
-    { label: "10 hours + road test", price: 550, roadTest: true, payLink: "" },
+    { label: "1 hour lesson", price: 50, roadTest: false, payLink: "https://buy.stripe.com/00w7sEfd784g53P5oF1440d" },
+    { label: "2 hours + road test", price: 200, roadTest: true, payLink: "https://buy.stripe.com/4gM3coaWRacogMxcR714409" },
+    { label: "3 hours + road test", price: 250, roadTest: true, payLink: "https://buy.stripe.com/14A14g7KF70cao99EV1440a" },
+    { label: "4 hours + road test", price: 300, roadTest: true, payLink: "https://buy.stripe.com/dRmdR25Cx2JW0Nz9EV14406" },
+    { label: "5 hours + road test", price: 330, roadTest: true, popular: true, payLink: "https://buy.stripe.com/9B6eV6e93gAM8g14kB14403" },
+    { label: "10 hours + road test", price: 550, roadTest: true, payLink: "https://buy.stripe.com/dRmeV66GB3O02VH6sJ14404" },
   ],
 
-  // Individual G (full licence) lessons and bundles (before HST)
+  // Individual G (full licence) lessons and bundles
   g: [
-    { label: "1 hour lesson", price: 60, roadTest: false, payLink: "" },
-    { label: "2 hours + road test", price: 250, roadTest: true, payLink: "" },
-    { label: "3 hours + road test", price: 300, roadTest: true, popular: true, payLink: "" },
-    { label: "4 hours + road test", price: 360, roadTest: true, payLink: "" },
-    { label: "5 hours + road test", price: 400, roadTest: true, payLink: "" },
+    { label: "1 hour lesson", price: 60, roadTest: false, payLink: "https://buy.stripe.com/9B6dR23upgAMbsdaIZ14408" },
+    { label: "2 hours + road test", price: 250, roadTest: true, payLink: "https://buy.stripe.com/00waEQ5Cxaco0Nz6sJ14402" },
+    { label: "3 hours + road test", price: 300, roadTest: true, popular: true, payLink: "https://buy.stripe.com/6oU14g7KFgAM8g12ct14400" },
+    { label: "4 hours + road test", price: 360, roadTest: true, payLink: "https://buy.stripe.com/00waEQ4yt5W867T2ct14405" },
+    { label: "5 hours + road test", price: 400, roadTest: true, payLink: "https://buy.stripe.com/14A4gsghbfwI8g1aIZ14401" },
   ],
 };
 
@@ -210,10 +209,8 @@ const REVIEWS_CONFIG = {
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 const money = (n) => "$" + n.toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const withTax = (n) => Math.round(n * (1 + CONFIG.hst) * 100) / 100;
 // One label used by the cards, tables and booking dropdown so they always match
-const pkgLabel = (prefix, label, price) =>
-  `${prefix} ${label}: $${price} + HST (${money(withTax(price))} total)`;
+const pkgLabel = (prefix, label, price) => `${prefix} ${label}: $${price}`;
 
 // Every package keyed by its booking label, so the form can find its payment link
 const allPackages = () => [
@@ -247,12 +244,11 @@ function renderBdeCards() {
         <h3>${p.name}</h3>
         <p class="card-tagline">${p.tagline}</p>
         <div class="card-price">
-          <span class="amount">$${p.price}</span><span class="tax">+ HST</span>
-          <span class="total">${money(withTax(p.price))} total incl. HST</span>
+          <span class="amount">$${p.price}</span>
         </div>
         <ul class="checklist">${p.features.map((f) => `<li>${f}</li>`).join("")}</ul>
         <a href="#book" class="btn ${p.featured ? "btn-primary" : "btn-outline"} btn-block" data-select-package="${pkgLabel("BDE", p.name, p.price)}">Choose ${p.name}</a>
-        ${payUrl(p.payLink) ? `<a href="${payUrl(p.payLink)}" class="btn btn-pay btn-block" target="_blank" rel="noopener">${LOCK} Pay online · ${money(withTax(p.price))}</a>` : ""}
+        ${payUrl(p.payLink) ? `<a href="${payUrl(p.payLink)}" class="btn btn-pay btn-block" target="_blank" rel="noopener">${LOCK} Pay online · ${money(p.price)}</a>` : ""}
       </article>`
     )
     .join("");
@@ -264,7 +260,7 @@ function renderTable(id, rows, prefix) {
   if (!table) return;
   table.innerHTML = `
     <thead>
-      <tr><th>Option</th><th>Price</th><th>Total (incl. HST)</th><th></th></tr>
+      <tr><th>Option</th><th>Price</th><th></th></tr>
     </thead>
     <tbody>
       ${rows
@@ -272,8 +268,7 @@ function renderTable(id, rows, prefix) {
           (r) => `
         <tr>
           <td class="label">${r.label}${r.popular ? '<span class="pill">Popular</span>' : ""}</td>
-          <td class="price">${money(r.price)} <span class="hst">+ HST</span></td>
-          <td class="total"><span class="total-label">Total </span>${money(withTax(r.price))}<span class="total-label"> incl. HST</span></td>
+          <td class="price">${money(r.price)}</td>
           <td class="action"><a href="#book" data-select-package="${pkgLabel(prefix, r.label, r.price)}">Book →</a>${payUrl(r.payLink) ? `<a href="${payUrl(r.payLink)}" class="pay-link" target="_blank" rel="noopener">${LOCK} Pay</a>` : ""}</td>
         </tr>`
         )
@@ -481,10 +476,10 @@ function showPaymentOptions(statusEl, packageLabel, email) {
   const link = pkg && payUrl(pkg.payLink, email);
   const parts = [];
   if (link) {
-    parts.push(`<a href="${link}" class="btn btn-pay" target="_blank" rel="noopener">${LOCK} Pay ${money(withTax(pkg.price))} online now</a>`);
+    parts.push(`<a href="${link}" class="btn btn-pay" target="_blank" rel="noopener">${LOCK} Pay ${money(pkg.price)} online now</a>`);
   }
   if (CONFIG.etransferEmail) {
-    const amount = pkg ? `<strong>${money(withTax(pkg.price))}</strong>` : "your package total";
+    const amount = pkg ? `<strong>${money(pkg.price)}</strong>` : "your package total";
     parts.push(`<div class="etransfer">
       <span><strong>Interac e-Transfer:</strong> send ${amount} to <strong>${CONFIG.etransferEmail}</strong></span>
       <button type="button" class="copy-email">Copy email</button>

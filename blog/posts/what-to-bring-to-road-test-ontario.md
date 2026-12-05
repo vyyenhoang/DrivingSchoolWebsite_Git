@@ -92,7 +92,7 @@ These are DriveTest's current fees, which include taxes:
 
 Road test fees are prepaid when you book, so you do not need to bring money for a regular appointment. If you cancel within 48 hours, arrive late or do not show up, you lose the prepaid fee unless an exception such as illness with proof applies. Fees can change, so confirm them on the [DriveTest fee list](https://drivetest.ca/tests/fees/) when you book.
 
-If you want our car for the test, Public Star's G2 packages with a road test start at $200 + HST ($226.00) for 2 hours of lessons plus the test, and our most popular G2 package is 5 hours + road test for $330 + HST ($372.90). G packages with a road test start at $250 + HST ($282.50). These are separate from DriveTest's fee. See our [driving lesson cost guide](/blog/driving-lessons-cost-ontario/) for every package.
+If you want our car for the test, Public Star's G2 packages with a road test start at $200 for 2 hours of lessons plus the test, and our most popular G2 package is 5 hours + road test for $330. G packages with a road test start at $250. These are separate from DriveTest's fee. See our [driving lesson cost guide](/blog/driving-lessons-cost-ontario/) for every package.
 
 If nerves are a bigger worry than the checklist, our guide on [beating road test anxiety](/blog/road-test-anxiety-tips/) has practical ways to stay calm, and our [winter driving tips for new drivers](/blog/winter-driving-tips-new-drivers/) help if your test is in the cold months.
 

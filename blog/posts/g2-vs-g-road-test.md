@@ -106,12 +106,12 @@ Our instructors train students for the G2 and G tests around the Metro East, Por
 
 | Package | G2 price | G price |
 | --- | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) | $60 + HST ($67.80) |
-| 2 hours + road test | $200 + HST ($226.00) | $250 + HST ($282.50) |
-| 3 hours + road test | $250 + HST ($282.50) | $300 + HST ($339.00) |
-| 4 hours + road test | $300 + HST ($339.00) | $360 + HST ($406.80) |
-| 5 hours + road test | $330 + HST ($372.90) | $400 + HST ($452.00) |
-| 10 hours + road test | $550 + HST ($621.50) | Not offered |
+| 1 hour lesson | $50 | $60 |
+| 2 hours + road test | $200 | $250 |
+| 3 hours + road test | $250 | $300 |
+| 4 hours + road test | $300 | $360 |
+| 5 hours + road test | $330 | $400 |
+| 10 hours + road test | $550 | Not offered |
 
 For a full breakdown of BDE, G2 and G options, see our [driving lesson price guide](/blog/driving-lessons-cost-ontario/).
 

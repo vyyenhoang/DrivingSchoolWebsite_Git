@@ -99,7 +99,7 @@ If your test is in the winter months, practise in winter conditions first. Our g
 
 Nothing replaces practice with someone calm beside you. A winter lesson lets you feel how much longer the car takes to stop and how gently you need to steer on a snowy street or a slushy on ramp.
 
-Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50 plus HST ($56.50 total). Not sure how much practice you need? See [how many driving lessons you need before your G2](/blog/how-many-driving-lessons-before-g2/), or call (437) 777-4494 to book.
+Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50. Not sure how much practice you need? See [how many driving lessons you need before your G2](/blog/how-many-driving-lessons-before-g2/), or call (437) 777-4494 to book.
 
 ## Frequently asked questions
 

@@ -1,8 +1,8 @@
 # Public Star Driving School: full site content
 
-Source: https://publicstardrivingschool.com/ . Generated 2026-12-04. Prices are in Canadian dollars; HST is 13%.
+Source: https://publicstardrivingschool.com/ . Generated 2026-12-04. Prices are in Canadian dollars.
 
-Public Star Driving School is an MTO-approved driving school in Ajax, Ontario, Canada, offering one-on-one G2 and G driving lessons, road test packages and the Beginner Driver Education (BDE) course with free pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. G2 lessons start at $50/hour + HST ($56.50) and G lessons at $60/hour + HST ($67.80).
+Public Star Driving School is an MTO-approved driving school in Ajax, Ontario, Canada, offering one-on-one G2 and G driving lessons, road test packages and the Beginner Driver Education (BDE) course with free pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. G2 lessons start at $50/hour and G lessons at $60/hour.
 
 ## Key facts
 
@@ -24,24 +24,24 @@ Public Star Driving School is an MTO-approved driving school in Ajax, Ontario, C
 ## Prices
 
 Full Beginner Driver Education (BDE) course, MTO-approved:
-- Basic: $499 + HST ($563.87 total). Everything you need to earn your BDE certificate. Includes: 20 hrs online theory (self-paced); 10 hrs one-on-one in-car lessons; 10 hrs homelink assignments; Defensive driving & intersection techniques; Road test preparation; MTO certificate processing; Free pick-up & drop-off.
-- Premium: $649 + HST ($733.37 total). Extra practice plus our car for your road test. Includes: Everything in Basic; 11 hrs one-on-one in-car lessons; Use of instructor's car for G2 road test; Road test booking assistance; Free pick-up & drop-off.
-- Advanced: $799 + HST ($902.87 total). Maximum preparation for nervous or first-time drivers. Includes: Everything in Premium; 15 hrs one-on-one in-car lessons; Use of instructor's car for G2 road test; Road test booking assistance; Free pick-up & drop-off.
+- Basic: $499. Everything you need to earn your BDE certificate. Includes: 20 hrs online theory (self-paced); 10 hrs one-on-one in-car lessons; 10 hrs homelink assignments; Defensive driving & intersection techniques; Road test preparation; MTO certificate processing; Free pick-up & drop-off.
+- Premium: $649. Extra practice plus our car for your road test. Includes: Everything in Basic; 11 hrs one-on-one in-car lessons; Use of instructor's car for G2 road test; Road test booking assistance; Free pick-up & drop-off.
+- Advanced: $799. Maximum preparation for nervous or first-time drivers. Includes: Everything in Premium; 15 hrs one-on-one in-car lessons; Use of instructor's car for G2 road test; Road test booking assistance; Free pick-up & drop-off.
 
 G2 lessons and road test bundles (road test bundles include use of the instructor's car):
-- G2 1 hour lesson: $50 + HST ($56.50 total)
-- G2 2 hours + road test: $200 + HST ($226 total)
-- G2 3 hours + road test: $250 + HST ($282.50 total)
-- G2 4 hours + road test: $300 + HST ($339 total)
-- G2 5 hours + road test: $330 + HST ($372.90 total)
-- G2 10 hours + road test: $550 + HST ($621.50 total)
+- G2 1 hour lesson: $50
+- G2 2 hours + road test: $200
+- G2 3 hours + road test: $250
+- G2 4 hours + road test: $300
+- G2 5 hours + road test: $330
+- G2 10 hours + road test: $550
 
 G lessons and road test bundles (road test bundles include use of the instructor's car):
-- G 1 hour lesson: $60 + HST ($67.80 total)
-- G 2 hours + road test: $250 + HST ($282.50 total)
-- G 3 hours + road test: $300 + HST ($339 total)
-- G 4 hours + road test: $360 + HST ($406.80 total)
-- G 5 hours + road test: $400 + HST ($452 total)
+- G 1 hour lesson: $60
+- G 2 hours + road test: $250
+- G 3 hours + road test: $300
+- G 4 hours + road test: $360
+- G 5 hours + road test: $400
 
 DriveTest road test fees are separate and paid to DriveTest.
 
@@ -165,7 +165,7 @@ Even if your road test is in daylight, night practice builds the scanning and sp
 
 The best way to get comfortable in the dark is to practise with a calm, experienced driver beside you. Start on quiet, well lit streets you know, then move to busier roads and unlit stretches as your confidence grows. Winter evenings add slush and black ice, so our winter driving tips (/blog/winter-driving-tips-new-drivers/) are worth reading too.
 
-Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50 plus HST ($56.50 total). Call (437) 777-4494 to book.
+Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50. Call (437) 777-4494 to book.
 
 ## Frequently asked questions
 
@@ -285,15 +285,15 @@ Forcing another driver to brake or swerve because you did not see them is the ki
 
 Say each step out loud during practice drives: "mirror, shoulder, signal, check, move." Start on quiet multi-lane roads, then move to busier streets and finally the highway once you have your G2.
 
-Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area, and a lesson can focus entirely on lane changes and observation. Current prices (HST is 13%):
+Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area, and a lesson can focus entirely on lane changes and observation. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
+| G2 1 hour lesson | $50 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
 
 See every package in our driving lesson price guide (/blog/driving-lessons-cost-ontario/), or read the full guide on how to pass the G2 road test (/blog/how-to-pass-g2-road-test/).
 
@@ -401,14 +401,14 @@ If you want the full picture of what examiners look for, read how to pass the G2
 
 ## Practise intersections with an instructor
 
-Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area. A lesson can focus on all-way stops, uncontrolled intersections and busy plazas until the rules feel automatic. Current prices (HST is 13%):
+Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area. A lesson can focus on all-way stops, uncontrolled intersections and busy plazas until the rules feel automatic. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 2 hours + road test | $200 + HST ($226.00) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
+| G2 1 hour lesson | $50 |
+| G2 2 hours + road test | $200 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
 
 See every package in our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -490,14 +490,14 @@ Ontario notes that approved schools set their own rates, and they vary across th
 - Are there extra fees? Ask about pick-up, cancellation and certificate fees before you book.
 - Is the DriveTest fee separate? It always is. You pay it to DriveTest, so check the current amount on drivetest.ca (https://drivetest.ca/).
 
-For reference, these are Public Star's current prices, with the total including 13% HST in brackets:
+For reference, these are Public Star's current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| BDE Basic | $499 + HST ($563.87) |
+| G2 1 hour lesson | $50 |
+| G2 5 hours + road test | $330 |
+| G 3 hours + road test | $300 |
+| BDE Basic | $499 |
 
 Our driving lesson price guide (/blog/driving-lessons-cost-ontario/) lists every package and what each one includes.
 
@@ -650,14 +650,14 @@ If you are preparing for your test near a specific centre, our guides to Metro E
 
 ## Lessons focused on intersections
 
-Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area. If left turns make you nervous, a lesson can focus on nothing but intersections. Current prices (HST is 13%):
+Public Star instructors teach in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York, with free pick-up and drop-off in our service area. If left turns make you nervous, a lesson can focus on nothing but intersections. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 2 hours + road test | $200 + HST ($226.00) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
+| G2 1 hour lesson | $50 |
+| G2 2 hours + road test | $200 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
 
 See every package in our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -760,7 +760,7 @@ The handbook also reminds you that driving aids such as back cameras, automatic 
 
 Public Star Driving School helps students in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa get ready for a G2 retest. Bring your examiner's report to your first lesson and we will build the session around the exact mistakes on it.
 
-Our G2 lessons are $50 + HST ($56.50) for one hour. If you want our car and instructor on test day too, our 2 hours + road test package is $200 + HST ($226.00), and our most popular 5 hours + road test package is $330 + HST ($372.90). These prices are separate from DriveTest's retest fee. If you are not sure how much practice you need, read how many driving lessons you need before your G2 (/blog/how-many-driving-lessons-before-g2/) and how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/).
+Our G2 lessons are $50 for one hour. If you want our car and instructor on test day too, our 2 hours + road test package is $200, and our most popular 5 hours + road test package is $330. These prices are separate from DriveTest's retest fee. If you are not sure how much practice you need, read how many driving lessons you need before your G2 (/blog/how-many-driving-lessons-before-g2/) and how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/).
 
 ## Frequently asked questions
 
@@ -870,7 +870,7 @@ You can pay $16.00 and try again. DriveTest says test results are valid for one 
 
 You walk out with a G1 licence and start the graduated licensing process. In most cases you practise for 12 months before your G2 road test, or 8 months if you finish a government-approved Beginner Driver Education (BDE) course. You have five years to finish the whole process. Our G1 to G timeline guide (/blog/g1-to-g-licence-timeline-ontario/) walks through every step, and our guide on whether BDE is worth it (/blog/is-bde-course-worth-it/) explains the shorter wait and what the course includes.
 
-With a G1, you can drive on any road, including the 401, when you are with an Ontario certified driving instructor. Public Star's MTO-approved BDE courses start at $499 + HST ($563.87 total) and include 10 hours of one-on-one in-car lessons with free pick-up and drop-off. Single G2 lessons are $50 + HST ($56.50). If you are not sure how much practice you will need, read how many driving lessons you need before your G2 test (/blog/how-many-driving-lessons-before-g2/).
+With a G1, you can drive on any road, including the 401, when you are with an Ontario certified driving instructor. Public Star's MTO-approved BDE courses start at $499 and include 10 hours of one-on-one in-car lessons with free pick-up and drop-off. Single G2 lessons are $50. If you are not sure how much practice you will need, read how many driving lessons you need before your G2 test (/blog/how-many-driving-lessons-before-g2/).
 
 We teach new G1 drivers across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa.
 
@@ -903,7 +903,7 @@ No. The G1 licence package is paid once. Each extra knowledge test attempt is $1
 URL: https://publicstardrivingschool.com/blog/driving-lessons-scarborough/
 Published: 2026-11-27. Updated: 2026-11-27.
 
-Quick answer: Driving lessons in Scarborough are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet streets to busy roads like Lawrence Avenue East and Highway 401. At Public Star, a single G2 lesson is $50 + HST ($56.50) and a G lesson is $60 + HST ($67.80), and every hours plus road test bundle includes a warm-up and the use of our car at Metro East or Port Union DriveTest.
+Quick answer: Driving lessons in Scarborough are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet streets to busy roads like Lawrence Avenue East and Highway 401. At Public Star, a single G2 lesson is $50 and a G lesson is $60, and every hours plus road test bundle includes a warm-up and the use of our car at Metro East or Port Union DriveTest.
 
 Scarborough is one of the busiest places in the GTA to learn to drive. You get wide arterial roads, heavy bus traffic, plazas on every corner and Highway 401 cutting right across the middle. That can feel like a lot at first, but it also means that once you can drive comfortably here, a road test rarely throws anything new at you.
 
@@ -972,18 +972,18 @@ Our guide on how many driving lessons you need before your G2 (/blog/how-many-dr
 
 ## How much do driving lessons cost in Scarborough?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day, so you do not need to borrow a car or arrange a ride to the centre. If that is all you need, our guide to renting a car for your road test (/blog/road-test-car-rental-ontario/) explains how it works. The DriveTest road test fee is separate and paid to DriveTest; check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/). For every package, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -1024,7 +1024,7 @@ As soon as you have your G1. You can book a single lesson or a bundle without si
 URL: https://publicstardrivingschool.com/blog/refresher-driving-lessons-seniors-returning-drivers/
 Published: 2026-11-26. Updated: 2026-11-26.
 
-Quick answer: Refresher lessons help seniors and returning drivers rebuild confidence and update old habits, and at Public Star a one hour G lesson is $60 + HST ($67.80) with free pick-up. In Ontario, drivers 80 and over renew every 2 years with a vision test and a 5 minute screening exercise, and some are asked to pass a road test. If your full licence has been expired 1 to 3 years you need a vision test; from 3 to 10 years you also need a written test and two road tests.
+Quick answer: Refresher lessons help seniors and returning drivers rebuild confidence and update old habits, and at Public Star a one hour G lesson is $60 with free pick-up. In Ontario, drivers 80 and over renew every 2 years with a vision test and a 5 minute screening exercise, and some are asked to pass a road test. If your full licence has been expired 1 to 3 years you need a vision test; from 3 to 10 years you also need a written test and two road tests.
 
 Maybe you have not driven since you moved to Canada years ago. Maybe a spouse always did the driving, or you are heading into your 80+ licence renewal and want to feel sure of yourself. Whatever the reason, a few refresher lessons are one of the easiest ways to get comfortable behind the wheel again.
 
@@ -1093,12 +1093,12 @@ Many drivers also like to review defensive driving tips (/blog/defensive-driving
 
 We offer patient, one-on-one refresher lessons across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, with free pick-up and drop-off at your home.
 
-| Lesson | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 1 hour G2 lesson | $50 + HST | $56.50 |
-| 3 hours + G road test | $300 + HST | $339.00 |
-| 5 hours + G2 road test | $330 + HST | $372.90 |
+| Lesson | Price |
+| --- | --- |
+| 1 hour G lesson | $60 |
+| 1 hour G2 lesson | $50 |
+| 3 hours + G road test | $300 |
+| 5 hours + G2 road test | $330 |
 
 If you have a full G licence, the G lesson is the right fit. If you are retaking tests after a long expiry, the road test packages include practice and our car for test day. See the driving lesson price guide (/blog/driving-lessons-cost-ontario/) for every package.
 
@@ -1211,7 +1211,7 @@ Also pay your premium on time. FSRA warns that having a policy cancelled for non
 
 ## How driving lessons fit in
 
-Lessons will not set your insurance price, but they help in two ways: a recognized course can qualify you for a discount, and good habits help you keep the clean record that brings your premium down over time. Our BDE packages start at $499 + HST ($563.87), with online theory and one-on-one in-car lessons, and single G2 lessons are $50 + HST ($56.50) an hour. We also teach the defensive driving skills (/blog/defensive-driving-tips-ontario/) that help you avoid the at-fault collisions insurers watch for. Check the G1 to G licence timeline (/blog/g1-to-g-licence-timeline-ontario/) to plan when each discount could apply.
+Lessons will not set your insurance price, but they help in two ways: a recognized course can qualify you for a discount, and good habits help you keep the clean record that brings your premium down over time. Our BDE packages start at $499, with online theory and one-on-one in-car lessons, and single G2 lessons are $50 an hour. We also teach the defensive driving skills (/blog/defensive-driving-tips-ontario/) that help you avoid the at-fault collisions insurers watch for. Check the G1 to G licence timeline (/blog/g1-to-g-licence-timeline-ontario/) to plan when each discount could apply.
 
 ## Frequently asked questions
 
@@ -1347,7 +1347,7 @@ Most demerit points come from a handful of habits. These are the ones we work on
 
 ## Can a driving lesson help?
 
-A refresher lesson is a simple way to catch habits that lead to tickets before they cost you points or your licence. Our G2 lessons are $50 + HST ($56.50) for one hour, and our 5 hours + road test package is $330 + HST ($372.90). If you are getting ready for your test, read how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/) and our list of G2 road test automatic fails (/blog/g2-road-test-automatic-fails/).
+A refresher lesson is a simple way to catch habits that lead to tickets before they cost you points or your licence. Our G2 lessons are $50 for one hour, and our 5 hours + road test package is $330. If you are getting ready for your test, read how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/) and our list of G2 road test automatic fails (/blog/g2-road-test-automatic-fails/).
 
 ## Frequently asked questions
 
@@ -1467,12 +1467,12 @@ Examiners on the G2 and G tests score observation, space and signalling througho
 
 Our Ontario certified instructors build these habits into every lesson, on the residential streets, busy intersections and highways around Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. Pick-up and drop-off are free.
 
-| Lesson | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G2 lesson | $50 + HST | $56.50 |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 5 hours + G2 road test | $330 + HST | $372.90 |
-| 3 hours + G road test | $300 + HST | $339.00 |
+| Lesson | Price |
+| --- | --- |
+| 1 hour G2 lesson | $50 |
+| 1 hour G lesson | $60 |
+| 5 hours + G2 road test | $330 |
+| 3 hours + G road test | $300 |
 
 Our BDE packages also include defensive driving and intersection techniques. See the driving lesson price guide (/blog/driving-lessons-cost-ontario/) for every option.
 
@@ -1586,12 +1586,12 @@ If you are working toward your full G, highway driving is the heart of the test.
 
 Our instructors practise 401 merges, collector to express transfers and exits with students across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, with free pick-up and drop-off. G1 students can practise on the highway legally in our lesson cars because our instructors are Ontario certified.
 
-| Lesson | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G2 lesson | $50 + HST | $56.50 |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 5 hours + G2 road test | $330 + HST | $372.90 |
-| 3 hours + G road test | $300 + HST | $339.00 |
+| Lesson | Price |
+| --- | --- |
+| 1 hour G2 lesson | $50 |
+| 1 hour G lesson | $60 |
+| 5 hours + G2 road test | $330 |
+| 3 hours + G road test | $300 |
 
 See our full driving lesson price guide (/blog/driving-lessons-cost-ontario/) for every package.
 
@@ -1707,7 +1707,7 @@ DriveTest says its full time centres aim to have road tests available within 42 
 
 Once you have a date, plan your lessons backward from it. A few focused lessons in the weeks before the test help more than one long session the night before. Our guide on how many driving lessons you need before your G2 (/blog/how-many-driving-lessons-before-g2/) helps you decide, and how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/) covers what examiners look for.
 
-Public Star students in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa can add our car and instructor to their test day. Our G2 packages with a road test start at $200 + HST ($226.00) for 2 hours of lessons plus the test, and the most popular package is 5 hours + road test for $330 + HST ($372.90). These are separate from DriveTest's fee. Tell us your booked date and centre, and we will schedule your warm up lesson in the same car you will test in.
+Public Star students in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa can add our car and instructor to their test day. Our G2 packages with a road test start at $200 for 2 hours of lessons plus the test, and the most popular package is 5 hours + road test for $330. These are separate from DriveTest's fee. Tell us your booked date and centre, and we will schedule your warm up lesson in the same car you will test in.
 
 ## Frequently asked questions
 
@@ -1821,7 +1821,7 @@ These are DriveTest's current fees, which include taxes:
 
 Road test fees are prepaid when you book, so you do not need to bring money for a regular appointment. If you cancel within 48 hours, arrive late or do not show up, you lose the prepaid fee unless an exception such as illness with proof applies. Fees can change, so confirm them on the DriveTest fee list (https://drivetest.ca/tests/fees/) when you book.
 
-If you want our car for the test, Public Star's G2 packages with a road test start at $200 + HST ($226.00) for 2 hours of lessons plus the test, and our most popular G2 package is 5 hours + road test for $330 + HST ($372.90). G packages with a road test start at $250 + HST ($282.50). These are separate from DriveTest's fee. See our driving lesson cost guide (/blog/driving-lessons-cost-ontario/) for every package.
+If you want our car for the test, Public Star's G2 packages with a road test start at $200 for 2 hours of lessons plus the test, and our most popular G2 package is 5 hours + road test for $330. G packages with a road test start at $250. These are separate from DriveTest's fee. See our driving lesson cost guide (/blog/driving-lessons-cost-ontario/) for every package.
 
 If nerves are a bigger worry than the checklist, our guide on beating road test anxiety (/blog/road-test-anxiety-tips/) has practical ways to stay calm, and our winter driving tips for new drivers (/blog/winter-driving-tips-new-drivers/) help if your test is in the cold months.
 
@@ -1930,15 +1930,15 @@ The examiner gives you a full report at the end of the test and explains any mis
 
 ## Road test packages for Port Union
 
-Our road test packages include our instructor's car for the test, a warm-up drive first, and pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. Prices are before and after 13% HST:
+Our road test packages include our instructor's car for the test, a warm-up drive first, and pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. Current prices:
 
 | Package | Price |
 | --- | --- |
-| G2: 2 hours + road test | $200 + HST ($226.00) |
-| G2: 3 hours + road test | $250 + HST ($282.50) |
-| G2: 5 hours + road test | $330 + HST ($372.90) |
-| G: 2 hours + road test | $250 + HST ($282.50) |
-| G: 3 hours + road test | $300 + HST ($339.00) |
+| G2: 2 hours + road test | $200 |
+| G2: 3 hours + road test | $250 |
+| G2: 5 hours + road test | $330 |
+| G: 2 hours + road test | $250 |
+| G: 3 hours + road test | $300 |
 
 The DriveTest road test fee is separate and paid to DriveTest. For every package, see our driving lesson cost guide (/blog/driving-lessons-cost-ontario/), and for general tips read how to pass your G2 road test on the first try (/blog/how-to-pass-g2-road-test/).
 
@@ -2065,7 +2065,7 @@ If your test is in the winter months, practise in winter conditions first. Our g
 
 Nothing replaces practice with someone calm beside you. A winter lesson lets you feel how much longer the car takes to stop and how gently you need to steer on a snowy street or a slushy on ramp.
 
-Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50 plus HST ($56.50 total). Not sure how much practice you need? See how many driving lessons you need before your G2 (/blog/how-many-driving-lessons-before-g2/), or call (437) 777-4494 to book.
+Public Star Driving School offers one-on-one lessons with free pick-up and drop-off across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. A one hour G2 lesson is $50. Not sure how much practice you need? See how many driving lessons you need before your G2 (/blog/how-many-driving-lessons-before-g2/), or call (437) 777-4494 to book.
 
 ## Frequently asked questions
 
@@ -2161,8 +2161,8 @@ It happens, and it is not the end of the road. Ask the examiner for your score s
 
 Our instructors work with a lot of first-time and nervous drivers across Ajax, Pickering, Whitby, Oshawa, Scarborough and North York. Lessons are one-on-one, so you can go at your own pace and ask as many questions as you need.
 
-- Single G2 lessons are $50 + HST ($56.50) per hour, good for practising one task you dread.
-- Road test bundles include lesson time, a warm-up drive right before the test and the use of our car on test day. Our most popular G2 bundle, 5 hours + road test, is $330 + HST ($372.90).
+- Single G2 lessons are $50 per hour, good for practising one task you dread.
+- Road test bundles include lesson time, a warm-up drive right before the test and the use of our car on test day. Our most popular G2 bundle, 5 hours + road test, is $330.
 
 Not sure how much practice you need? Our guide on how many driving lessons you need before the G2 (/blog/how-many-driving-lessons-before-g2/) helps you judge, and how to pass the G2 road test (/blog/how-to-pass-g2-road-test/) covers the skills examiners look for. Getting back behind the wheel after years away? Our guide to refresher driving lessons for seniors and returning drivers (/blog/refresher-driving-lessons-seniors-returning-drivers/) explains Ontario's renewal rules and what a first lesson looks like.
 
@@ -2288,12 +2288,12 @@ Our instructors run these exact tasks on residential streets similar to the ones
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 For a full test day plan, read how to pass the G2 road test (/blog/how-to-pass-g2-road-test/).
 
@@ -2406,11 +2406,11 @@ Our instructors practise parallel parking on the same kinds of residential stree
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 For the full test day plan, read our guide on how to pass the G2 road test (/blog/how-to-pass-g2-road-test/).
 
@@ -2542,7 +2542,7 @@ You hold your G2 for at least 12 months before you can take the G road test. Ont
 - Plan late-night trips. If you are 19 or under, count passengers before you leave after midnight.
 - Book a refresher before your G test. A lesson or two helps you fix habits that crept in.
 
-If you want help, our G lessons start at $60 + HST ($67.80) an hour, and our 3 hours + road test G package is $300 + HST ($339.00), which includes our car for the test and a warm-up drive. Still waiting for your G2 test? Read how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/) and the G2 automatic fails list (/blog/g2-road-test-automatic-fails/).
+If you want help, our G lessons start at $60 an hour, and our 3 hours + road test G package is $300, which includes our car for the test and a warm-up drive. Still waiting for your G2 test? Read how to pass the G2 road test on the first try (/blog/how-to-pass-g2-road-test/) and the G2 automatic fails list (/blog/g2-road-test-automatic-fails/).
 
 ## Frequently asked questions
 
@@ -2651,15 +2651,15 @@ None of this is hard to fix, but old habits are automatic. A few lessons with an
 
 Less than a brand new driver, in most cases. Experienced drivers often need only a couple of hours to learn Ontario test habits, then a run through the test route. Our guide on how many lessons you need before the G2 (/blog/how-many-driving-lessons-before-g2/) goes into more detail.
 
-Here are our packages that newcomers book most often (prices include 13% HST):
+Here are our packages that newcomers book most often:
 
-| Package | Price | Total with HST |
-| --- | --- | --- |
-| G2: 1 hour lesson | $50 | $56.50 |
-| G2: 2 hours + road test | $200 | $226.00 |
-| G2: 5 hours + road test | $330 | $372.90 |
-| G: 2 hours + road test | $250 | $282.50 |
-| G: 3 hours + road test | $300 | $339.00 |
+| Package | Price |
+| --- | --- |
+| G2: 1 hour lesson | $50 |
+| G2: 2 hours + road test | $200 |
+| G2: 5 hours + road test | $330 |
+| G: 2 hours + road test | $250 |
+| G: 3 hours + road test | $300 |
 
 Road test packages include the use of our car on test day. If you do not own a car in Canada yet, that matters: see renting a car for your road test (/blog/road-test-car-rental-ontario/). We offer free pick-up and drop-off in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York.
 
@@ -2692,7 +2692,7 @@ Yes. All our road test packages include the car on test day, plus a warm-up less
 URL: https://publicstardrivingschool.com/blog/driving-lessons-north-york/
 Published: 2026-11-12. Updated: 2026-11-12.
 
-Quick answer: Driving lessons in North York are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to Yonge Street, Sheppard Avenue and Highway 401. At Public Star, a single G2 lesson is $50 + HST ($56.50), a G lesson is $60 + HST ($67.80), and the G2 5 hours plus road test bundle is $330 + HST ($372.90), including a warm-up and our car on test day.
+Quick answer: Driving lessons in North York are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to Yonge Street, Sheppard Avenue and Highway 401. At Public Star, a single G2 lesson is $50, a G lesson is $60, and the G2 5 hours plus road test bundle is $330, including a warm-up and our car on test day.
 
 North York is the busiest of the six cities our instructors teach in. It has some of the heaviest traffic in Ontario, a stretch of Highway 401 that many new drivers find intimidating, and plenty of quiet side streets where you can learn the basics first. This guide explains how lessons in North York work, which roads help you prepare for your road test and what it all costs.
 
@@ -2768,20 +2768,20 @@ For the signs that you are ready to book, read how many driving lessons you need
 
 ## How much do driving lessons cost in North York?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| G 5 hours + road test | $400 + HST ($452.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| G 5 hours + road test | $400 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The road test fee itself is paid to DriveTest and is not included; check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/). For every package, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -2829,7 +2829,7 @@ Yes. You can book a single lesson or an hours plus road test bundle as soon as y
 URL: https://publicstardrivingschool.com/blog/driving-lessons-oshawa/
 Published: 2026-11-11. Updated: 2026-11-11.
 
-Quick answer: Driving lessons in Oshawa are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to downtown Oshawa, Simcoe Street and Highway 401. At Public Star, a single G2 lesson is $50 + HST ($56.50), a G lesson is $60 + HST ($67.80), and the G2 5 hours plus road test bundle is $330 + HST ($372.90), including a warm-up and our car on test day.
+Quick answer: Driving lessons in Oshawa are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to downtown Oshawa, Simcoe Street and Highway 401. At Public Star, a single G2 lesson is $50, a G lesson is $60, and the G2 5 hours plus road test bundle is $330, including a warm-up and our car on test day.
 
 Oshawa is one of the six cities our instructors teach in every week, a short drive east of our home base in Ajax. It is also home to the Oshawa DriveTest centre, which many Durham Region students choose for their road test. Whether you just passed your G1 knowledge test or you are getting ready for your G2 or G road test, this guide explains how lessons in Oshawa work, which local roads help you prepare and what it all costs.
 
@@ -2892,20 +2892,20 @@ For the signs that you are ready to book, read how many driving lessons you need
 
 ## How much do driving lessons cost in Oshawa?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| G 5 hours + road test | $400 + HST ($452.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| G 5 hours + road test | $400 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The road test fee itself is paid to DriveTest and is not included; check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/). For every package, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -2953,7 +2953,7 @@ Yes. You can book a single lesson or an hours plus road test bundle as soon as y
 URL: https://publicstardrivingschool.com/blog/driving-lessons-whitby/
 Published: 2026-11-10. Updated: 2026-11-10.
 
-Quick answer: Driving lessons in Whitby are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to Brock Street, Dundas Street and Highway 401. At Public Star, a single G2 lesson is $50 + HST ($56.50), a G lesson is $60 + HST ($67.80), and the G2 5 hours plus road test bundle is $330 + HST ($372.90), including a warm-up and our car on test day.
+Quick answer: Driving lessons in Whitby are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet residential streets up to Brock Street, Dundas Street and Highway 401. At Public Star, a single G2 lesson is $50, a G lesson is $60, and the G2 5 hours plus road test bundle is $330, including a warm-up and our car on test day.
 
 Whitby is one of the six cities our instructors teach in every week, just east of our home base in Ajax. Whether you just passed your G1 knowledge test or you are getting ready for your G2 or G road test, this guide explains how lessons in Whitby work, which local roads help you prepare, where Whitby drivers usually take their test, and what it all costs.
 
@@ -3016,20 +3016,20 @@ For the signs that you are ready to book, read how many driving lessons you need
 
 ## How much do driving lessons cost in Whitby?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 3 hours + road test | $250 + HST ($282.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| G 5 hours + road test | $400 + HST ($452.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 3 hours + road test | $250 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| G 5 hours + road test | $400 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The road test fee itself is paid to DriveTest and is not included; check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/). For every package, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/), and if you only need a car for test day, read about renting a car for your road test (/blog/road-test-car-rental-ontario/).
 
@@ -3077,7 +3077,7 @@ Yes. You can book a single lesson or an hours plus road test bundle as soon as y
 URL: https://publicstardrivingschool.com/blog/driving-lessons-pickering/
 Published: 2026-11-09. Updated: 2026-11-09.
 
-Quick answer: Driving lessons in Pickering are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet streets up to Kingston Road and Highway 401. At Public Star, a single G2 lesson is $50 + HST ($56.50), a G lesson is $60 + HST ($67.80), and the G2 5 hours plus road test bundle is $330 + HST ($372.90), including a warm-up and our car on test day.
+Quick answer: Driving lessons in Pickering are one-on-one sessions with a certified instructor who picks you up from home, school or work and builds from quiet streets up to Kingston Road and Highway 401. At Public Star, a single G2 lesson is $50, a G lesson is $60, and the G2 5 hours plus road test bundle is $330, including a warm-up and our car on test day.
 
 Pickering sits right next door to our home base in Ajax, so our instructors drive its streets every week. Whether you just got your G1 or you are getting ready for your G2 or G road test, this guide explains how lessons in Pickering work, which local roads help you prepare, where Pickering drivers usually take their test, and what it costs.
 
@@ -3140,19 +3140,19 @@ For the signs that you are ready to book, read how many driving lessons you need
 
 ## How much do driving lessons cost in Pickering?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 2 hours + road test | $200 + HST ($226.00) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 2 hours + road test | $200 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The road test fee itself is paid to DriveTest and is not included; check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/). For the full list of packages, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -3200,7 +3200,7 @@ Yes. You can book a single lesson or an hours plus road test bundle as soon as y
 URL: https://publicstardrivingschool.com/blog/driving-lessons-ajax/
 Published: 2026-11-08. Updated: 2026-11-08.
 
-Quick answer: Driving lessons in Ajax are one-on-one sessions with a certified instructor who picks you up from home, school or work, starting with an assessment and moving on to the skills on your road test. At Public Star, a single G2 lesson is $50 + HST ($56.50) and a G lesson is $60 + HST ($67.80), and hours plus road test bundles include a warm-up and the use of our car on test day.
+Quick answer: Driving lessons in Ajax are one-on-one sessions with a certified instructor who picks you up from home, school or work, starting with an assessment and moving on to the skills on your road test. At Public Star, a single G2 lesson is $50 and a G lesson is $60, and hours plus road test bundles include a warm-up and the use of our car on test day.
 
 Public Star Driving School is based in Ajax, so this is the town our instructors know best. If you are a new driver here, or you are getting ready for your G2 or G road test, this guide explains what a lesson actually looks like, which local roads are worth practising on, where Ajax drivers usually take their road test, and what it costs.
 
@@ -3263,18 +3263,18 @@ Our guide on how many driving lessons you need before your G2 (/blog/how-many-dr
 
 ## How much do driving lessons cost in Ajax?
 
-These are Public Star's current prices. HST is 13%, and the total is in brackets.
+These are Public Star's current prices.
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G2 10 hours + road test | $550 + HST ($621.50) |
-| G 1 hour lesson | $60 + HST ($67.80) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| BDE Basic | $499 + HST ($563.87) |
-| BDE Premium | $649 + HST ($733.37) |
-| BDE Advanced | $799 + HST ($902.87) |
+| G2 1 hour lesson | $50 |
+| G2 5 hours + road test | $330 |
+| G2 10 hours + road test | $550 |
+| G 1 hour lesson | $60 |
+| G 3 hours + road test | $300 |
+| BDE Basic | $499 |
+| BDE Premium | $649 |
+| BDE Advanced | $799 |
 
 Every hours plus road test bundle includes a warm-up before your test and the use of our instructor's car on test day. The DriveTest road test fee is separate and paid to DriveTest; check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/). For every package, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -3315,7 +3315,7 @@ As soon as you have your G1. You can book a single lesson or a bundle without en
 URL: https://publicstardrivingschool.com/blog/road-test-car-rental-ontario/
 Published: 2026-11-07. Updated: 2026-11-07.
 
-Quick answer: Yes, you can use a rented or driving school car for your Ontario road test, as long as it is in proper working condition, plated and insured, because Ontario's handbook says you must bring a vehicle that meets those standards. If the car fails the examiner's check, the test is declared out-of-order and you lose 50% of your road test fee. At Public Star, our G2 packages with our car for the test start at $200 + HST ($226.00), including lesson time and a warm-up drive.
+Quick answer: Yes, you can use a rented or driving school car for your Ontario road test, as long as it is in proper working condition, plated and insured, because Ontario's handbook says you must bring a vehicle that meets those standards. If the car fails the examiner's check, the test is declared out-of-order and you lose 50% of your road test fee. At Public Star, our G2 packages with our car for the test start at $200, including lesson time and a warm-up drive.
 
 You booked your road test, and now you need a car. Maybe the family car is not available, has a warning light on, or you just do not want to test in an unfamiliar vehicle. This guide covers what Ontario requires from the car, what happens if it is not ready, your options, and what a driving school car costs in Scarborough and Durham Region.
 
@@ -3383,24 +3383,24 @@ If you are not sure how much practice you need before the test, read how many dr
 
 ## How much does a road test car cost?
 
-Every "road test" package below includes our car for the test plus the lesson hours listed. Prices are before and after 13% HST.
+Every "road test" package below includes our car for the test plus the lesson hours listed.
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson (no road test car) | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson (no road test car) | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson (no road test car) | $60 + HST ($67.80) |
-| 2 hours + road test | $250 + HST ($282.50) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 4 hours + road test | $360 + HST ($406.80) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson (no road test car) | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
 Our Premium and Advanced BDE packages also include our car for your G2 road test. DriveTest's own road test fee is separate and is paid to DriveTest, not to us. Check the current amount on the DriveTest fee list (https://drivetest.ca/tests/fees/) when you book.
 
@@ -3435,7 +3435,7 @@ No. Ontario's handbook says electronic aids such as back cameras, automatic para
 
 ### How much is a road test car rental at Public Star?
 
-Our G2 packages with our car for the test start at $200 + HST ($226.00) for 2 hours plus the road test. G packages start at $250 + HST ($282.50).
+Our G2 packages with our car for the test start at $200 for 2 hours plus the road test. G packages start at $250.
 
 ---
 
@@ -3444,7 +3444,7 @@ Our G2 packages with our car for the test start at $200 + HST ($226.00) for 2 ho
 URL: https://publicstardrivingschool.com/blog/g1-to-g-licence-timeline-ontario/
 Published: 2026-11-06. Updated: 2026-11-06.
 
-Quick answer: In Ontario you hold your G1 for 12 months, or 8 months if you finish a government-approved driver education course, then hold your G2 for 12 months before the G road test. That makes the minimum 20 months with a course or 24 months without, and Ontario says most people take about 20 months. You have up to five years to finish, or you start over. Lessons are optional, and with us G2 lessons start at $50 + HST ($56.50) an hour, while DriveTest's own test and licence fees are listed on drivetest.ca.
+Quick answer: In Ontario you hold your G1 for 12 months, or 8 months if you finish a government-approved driver education course, then hold your G2 for 12 months before the G road test. That makes the minimum 20 months with a course or 24 months without, and Ontario says most people take about 20 months. You have up to five years to finish, or you start over. Lessons are optional, and with us G2 lessons start at $50 an hour, while DriveTest's own test and licence fees are listed on drivetest.ca.
 
 Getting a full G licence in Ontario is a two-step process, and the waiting periods matter more than anything else when you plan it. This guide lays out the timeline from your first G1 to your full G, what you can and cannot do at each stage, and what the process can cost. It is written for new drivers in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, but the rules are the same everywhere in Ontario.
 
@@ -3486,9 +3486,9 @@ Our BDE packages:
 
 | BDE package | Price |
 | --- | --- |
-| Basic | $499 + HST ($563.87) |
-| Premium | $649 + HST ($733.37) |
-| Advanced | $799 + HST ($902.87) |
+| Basic | $499 |
+| Premium | $649 |
+| Advanced | $799 |
 
 For a closer look at the trade-offs, read is the BDE course worth it (/blog/is-bde-course-worth-it/).
 
@@ -3517,22 +3517,22 @@ If you do want lessons or our car for test day, here are our current G2 and G pr
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson | $60 + HST ($67.80) |
-| 2 hours + road test | $250 + HST ($282.50) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 4 hours + road test | $360 + HST ($406.80) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
-For example, a student who takes our Premium BDE course and later a 3 hours + road test G package would pay $733.37 + $339.00 = $1,072.37 with us, plus DriveTest's own fees. Our driving lesson price guide (/blog/driving-lessons-cost-ontario/) compares more options.
+For example, a student who takes our Premium BDE course and later a 3 hours + road test G package would pay $649 + $300 = $949 with us, plus DriveTest's own fees. Our driving lesson price guide (/blog/driving-lessons-cost-ontario/) compares more options.
 
 ## Tips for keeping your timeline on track
 
@@ -3638,16 +3638,16 @@ A good plan for most drivers looks like this:
 
 ## How much do G2 lessons cost?
 
-These are our current G2 prices. HST is 13%, and the total is shown in brackets.
+These are our current G2 prices.
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 The road test packages include a warm-up before your test and the use of our instructor's car for the test itself, so you do not need to worry about a family car failing the vehicle check. The DriveTest road test fee is separate and paid to DriveTest. Check the current amount on drivetest.ca (https://drivetest.ca/tests/fees/).
 
@@ -3655,9 +3655,9 @@ If you want the 8 month option, our BDE packages are:
 
 | BDE package | Price |
 | --- | --- |
-| Basic | $499 + HST ($563.87) |
-| Premium | $649 + HST ($733.37) |
-| Advanced | $799 + HST ($902.87) |
+| Basic | $499 |
+| Premium | $649 |
+| Advanced | $799 |
 
 For a full breakdown, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -3773,17 +3773,17 @@ Our instructors teach around Oshawa and the rest of Durham Region every week. Wi
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson | $60 + HST ($67.80) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson | $60 |
+| 3 hours + road test | $300 |
+| 5 hours + road test | $400 |
 
 See every option in our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -3895,17 +3895,17 @@ Our instructors teach in the neighbourhoods around Metro East every week. With a
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 | G package | Price |
 | --- | --- |
-| 1 hour lesson | $60 + HST ($67.80) |
-| 3 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $400 + HST ($452.00) |
+| 1 hour lesson | $60 |
+| 3 hours + road test | $300 |
+| 5 hours + road test | $400 |
 
 See every option in our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -4026,12 +4026,12 @@ The simplest way to avoid both kinds of problem is to prepare with an instructor
 
 | G2 package | Price |
 | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) |
-| 2 hours + road test | $200 + HST ($226.00) |
-| 3 hours + road test | $250 + HST ($282.50) |
-| 4 hours + road test | $300 + HST ($339.00) |
-| 5 hours + road test | $330 + HST ($372.90) |
-| 10 hours + road test | $550 + HST ($621.50) |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test | $330 |
+| 10 hours + road test | $550 |
 
 During those lessons, your instructor drives the roads around your DriveTest centre and points out the exact moments where students tend to roll a stop or miss a shoulder check. See our driving lesson price guide (/blog/driving-lessons-cost-ontario/) for the full list of options, or our G2 vs G road test guide (/blog/g2-vs-g-road-test/) to see what comes after you pass.
 
@@ -4165,12 +4165,12 @@ Our instructors train students for the G2 and G tests around the Metro East, Por
 
 | Package | G2 price | G price |
 | --- | --- | --- |
-| 1 hour lesson | $50 + HST ($56.50) | $60 + HST ($67.80) |
-| 2 hours + road test | $200 + HST ($226.00) | $250 + HST ($282.50) |
-| 3 hours + road test | $250 + HST ($282.50) | $300 + HST ($339.00) |
-| 4 hours + road test | $300 + HST ($339.00) | $360 + HST ($406.80) |
-| 5 hours + road test | $330 + HST ($372.90) | $400 + HST ($452.00) |
-| 10 hours + road test | $550 + HST ($621.50) | Not offered |
+| 1 hour lesson | $50 | $60 |
+| 2 hours + road test | $200 | $250 |
+| 3 hours + road test | $250 | $300 |
+| 4 hours + road test | $300 | $360 |
+| 5 hours + road test | $330 | $400 |
+| 10 hours + road test | $550 | Not offered |
 
 For a full breakdown of BDE, G2 and G options, see our driving lesson price guide (/blog/driving-lessons-cost-ontario/).
 
@@ -4287,13 +4287,13 @@ Arrive at least 30 minutes early. Only you and the examiner may be in the car, s
 
 Many G2 drivers rarely drive on the 401 or the 407, so a few lessons focused on merging, lane changes at speed and exits make a big difference. Our instructors take students on the highways and expressways around the Metro East, Port Union and Oshawa DriveTest centres, with free pick-up across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa.
 
-| Public Star G package | Price | Total with HST |
-| --- | --- | --- |
-| 1 hour G lesson | $60 + HST | $67.80 |
-| 2 hours + road test | $250 + HST | $282.50 |
-| 3 hours + road test | $300 + HST | $339.00 |
-| 4 hours + road test | $360 + HST | $406.80 |
-| 5 hours + road test | $400 + HST | $452.00 |
+| Public Star G package | Price |
+| --- | --- |
+| 1 hour G lesson | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
 Every hours plus road test bundle includes the use of the instructor's car on test day and a warm-up drive first. See our full driving lesson price guide (/blog/driving-lessons-cost-ontario/) to compare G2, G and BDE options.
 
@@ -4326,22 +4326,22 @@ Yes. Public Star's G hours plus road test bundles include the instructor's car o
 URL: https://publicstardrivingschool.com/blog/driving-lessons-cost-ontario/
 Published: 2026-10-30. Updated: 2026-10-30.
 
-Quick answer: At Public Star Driving School, a one-hour G2 lesson costs $50 + HST ($56.50) and a G lesson costs $60 + HST ($67.80). Hours plus road test bundles start at $200 + HST for G2, and the full MTO-approved BDE course starts at $499 + HST. DriveTest charges its own test fees on top: $53.75 for the G2 road test and $91.25 for the G road test.
+Quick answer: At Public Star Driving School, a one-hour G2 lesson costs $50 and a G lesson costs $60. Hours plus road test bundles start at $200 for G2, and the full MTO-approved BDE course starts at $499. DriveTest charges its own test fees on top: $53.75 for the G2 road test and $91.25 for the G road test.
 
-Driving lessons in Ontario are priced three ways: by the hour, as a bundle of hours plus the use of a car for your road test, or as a full Beginner Driver Education (BDE) course. Which one is cheapest for you depends on where you are in the licensing process. This guide uses our real 2026 prices for Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, so you can see exact totals with HST.
+Driving lessons in Ontario are priced three ways: by the hour, as a bundle of hours plus the use of a car for your road test, or as a full Beginner Driver Education (BDE) course. Which one is cheapest for you depends on where you are in the licensing process. This guide uses our real 2026 prices for Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, so you can see exactly what you would pay.
 
 ## G2 lesson prices (for G1 drivers)
 
 If you hold a G1 and are preparing for your G2 road test, you can book single lessons or a bundle that includes our car on test day.
 
-| Option | Price before HST | Total with 13% HST |
-| --- | --- | --- |
-| 1 hour lesson | $50 | $56.50 |
-| 2 hours + road test | $200 | $226 |
-| 3 hours + road test | $250 | $282.50 |
-| 4 hours + road test | $300 | $339 |
-| 5 hours + road test (most popular) | $330 | $372.90 |
-| 10 hours + road test | $550 | $621.50 |
+| Option | Price |
+| --- | --- |
+| 1 hour lesson | $50 |
+| 2 hours + road test | $200 |
+| 3 hours + road test | $250 |
+| 4 hours + road test | $300 |
+| 5 hours + road test (most popular) | $330 |
+| 10 hours + road test | $550 |
 
 Every road test bundle includes the use of the instructor's dual-brake car for your test and a warm-up drive before it.
 
@@ -4349,23 +4349,23 @@ Every road test bundle includes the use of the instructor's dual-brake car for y
 
 The G test adds highway driving and is judged more strictly, so lessons focus on merging, lane changes at speed and complex city driving.
 
-| Option | Price before HST | Total with 13% HST |
-| --- | --- | --- |
-| 1 hour lesson | $60 | $67.80 |
-| 2 hours + road test | $250 | $282.50 |
-| 3 hours + road test (most popular) | $300 | $339 |
-| 4 hours + road test | $360 | $406.80 |
-| 5 hours + road test | $400 | $452 |
+| Option | Price |
+| --- | --- |
+| 1 hour lesson | $60 |
+| 2 hours + road test | $250 |
+| 3 hours + road test (most popular) | $300 |
+| 4 hours + road test | $360 |
+| 5 hours + road test | $400 |
 
 ## BDE course prices
 
 The full Beginner Driver Education course is MTO-approved and includes 20 hours of online theory, in-car lessons and 10 hours of homelink assignments.
 
-| Package | Price before HST | Total with 13% HST | In-car hours |
-| --- | --- | --- | --- |
-| Basic | $499 | $563.87 | 10 |
-| Premium (most popular) | $649 | $733.37 | 11, plus our car for your G2 test |
-| Advanced | $799 | $902.87 | 15, plus our car for your G2 test |
+| Package | Price | In-car hours |
+| --- | --- | --- |
+| Basic | $499 | 10 |
+| Premium (most popular) | $649 | 11, plus our car for your G2 test |
+| Advanced | $799 | 15, plus our car for your G2 test |
 
 Graduating from a BDE course lets you take your G2 road test after 8 months with a G1 instead of 12. Many insurers also give new drivers a discount for a BDE certificate. For a full breakdown, read Is the BDE course worth it in Ontario? (/blog/is-bde-course-worth-it/).
 
@@ -4387,7 +4387,7 @@ When you compare driving schools, a lower hourly rate does not always mean a low
 - Pick-up and drop-off. Ours is free anywhere in our service area. Some schools charge extra or ask you to come to them.
 - The car on test day. Using a school car for the road test is often an add-on elsewhere. Our bundles include it.
 - Lesson length. Make sure an "hour" is 60 minutes of driving, not including the drive to your home.
-- HST. Some schools quote prices with tax and some without. We always show both.
+- HST. Some schools quote prices before tax and add 13% HST at checkout. Our prices are the full amount you pay.
 - One-on-one time. Lessons should be just you and the instructor.
 
 ## How many lessons do you need?
@@ -4405,11 +4405,11 @@ Book one lesson first if you are unsure. Your instructor can tell you after an h
 
 ### How much is one driving lesson in Ontario?
 
-At Public Star Driving School, one hour costs $50 + HST ($56.50) for G2 preparation and $60 + HST ($67.80) for G preparation, with free pick-up and drop-off.
+At Public Star Driving School, one hour costs $50 for G2 preparation and $60 for G preparation, with free pick-up and drop-off.
 
 ### Is it cheaper to buy a driving lesson package?
 
-Usually, yes. Our 5 hours plus road test G2 bundle is $330 + HST, which includes our car on test day. Buying 5 single lessons and renting a car for the test separately would cost more. See our guide to renting a car for your road test (/blog/road-test-car-rental-ontario/).
+Usually, yes. Our 5 hours plus road test G2 bundle is $330, which includes our car on test day. Buying 5 single lessons and renting a car for the test separately would cost more. See our guide to renting a car for your road test (/blog/road-test-car-rental-ontario/).
 
 ### Do driving lesson prices include the road test fee?
 
@@ -4516,7 +4516,7 @@ Yes. Every Public Star hours plus road test bundle includes the use of the instr
 URL: https://publicstardrivingschool.com/blog/is-bde-course-worth-it/
 Published: 2026-10-30. Updated: 2026-10-30.
 
-Quick answer: For most new drivers, yes. An MTO-approved BDE course lets you take your G2 road test after 8 months with a G1 instead of 12, many insurers offer a discount to BDE graduates, and you get at least 10 hours of professional in-car training. At Public Star, BDE starts at $499 + HST ($563.87).
+Quick answer: For most new drivers, yes. An MTO-approved BDE course lets you take your G2 road test after 8 months with a G1 instead of 12, many insurers offer a discount to BDE graduates, and you get at least 10 hours of professional in-car training. At Public Star, BDE starts at $499.
 
 Beginner Driver Education, or BDE, is the Ministry of Transportation approved course for new drivers in Ontario. It is not required to get your licence, so the real question is whether the time it saves and the training you get are worth the price. Here is how to decide.
 
@@ -4546,11 +4546,11 @@ Ten hours with a professional instructor builds correct habits before bad ones f
 
 ## What BDE costs at Public Star
 
-| Package | Price before HST | Total with 13% HST | What you get |
-| --- | --- | --- | --- |
-| Basic | $499 | $563.87 | Full BDE, 10 hours in-car, certificate processing |
-| Premium | $649 | $733.37 | 11 hours in-car, our car for your G2 test, test booking help |
-| Advanced | $799 | $902.87 | 15 hours in-car, our car for your G2 test, test booking help |
+| Package | Price | What you get |
+| --- | --- | --- |
+| Basic | $499 | Full BDE, 10 hours in-car, certificate processing |
+| Premium | $649 | 11 hours in-car, our car for your G2 test, test booking help |
+| Advanced | $799 | 15 hours in-car, our car for your G2 test, test booking help |
 
 All packages include free pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. See all our lesson prices (/blog/driving-lessons-cost-ontario/) for single lessons and road test bundles.
 

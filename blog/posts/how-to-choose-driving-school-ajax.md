@@ -54,14 +54,14 @@ Ontario notes that approved schools set their own rates, and they vary across th
 - **Are there extra fees?** Ask about pick-up, cancellation and certificate fees before you book.
 - **Is the DriveTest fee separate?** It always is. You pay it to DriveTest, so check the current amount on [drivetest.ca](https://drivetest.ca/).
 
-For reference, these are Public Star's current prices, with the total including 13% HST in brackets:
+For reference, these are Public Star's current prices:
 
 | Package | Price |
 | --- | --- |
-| G2 1 hour lesson | $50 + HST ($56.50) |
-| G2 5 hours + road test | $330 + HST ($372.90) |
-| G 3 hours + road test | $300 + HST ($339.00) |
-| BDE Basic | $499 + HST ($563.87) |
+| G2 1 hour lesson | $50 |
+| G2 5 hours + road test | $330 |
+| G 3 hours + road test | $300 |
+| BDE Basic | $499 |
 
 Our [driving lesson price guide](/blog/driving-lessons-cost-ontario/) lists every package and what each one includes.
 

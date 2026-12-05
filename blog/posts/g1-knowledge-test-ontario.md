@@ -84,7 +84,7 @@ You can pay $16.00 and try again. DriveTest says test results are valid for one 
 
 You walk out with a G1 licence and start the graduated licensing process. In most cases you practise for 12 months before your G2 road test, or 8 months if you finish a government-approved Beginner Driver Education (BDE) course. You have five years to finish the whole process. Our [G1 to G timeline guide](/blog/g1-to-g-licence-timeline-ontario/) walks through every step, and our guide on [whether BDE is worth it](/blog/is-bde-course-worth-it/) explains the shorter wait and what the course includes.
 
-With a G1, you can drive on any road, including the 401, when you are with an Ontario certified driving instructor. Public Star's MTO-approved BDE courses start at $499 + HST ($563.87 total) and include 10 hours of one-on-one in-car lessons with free pick-up and drop-off. Single G2 lessons are $50 + HST ($56.50). If you are not sure how much practice you will need, read [how many driving lessons you need before your G2 test](/blog/how-many-driving-lessons-before-g2/).
+With a G1, you can drive on any road, including the 401, when you are with an Ontario certified driving instructor. Public Star's MTO-approved BDE courses start at $499 and include 10 hours of one-on-one in-car lessons with free pick-up and drop-off. Single G2 lessons are $50. If you are not sure how much practice you will need, read [how many driving lessons you need before your G2 test](/blog/how-many-driving-lessons-before-g2/).
 
 We teach new G1 drivers across Scarborough, North York, Pickering, Ajax, Whitby and Oshawa.
 

@@ -83,15 +83,15 @@ None of this is hard to fix, but old habits are automatic. A few lessons with an
 
 Less than a brand new driver, in most cases. Experienced drivers often need only a couple of hours to learn Ontario test habits, then a run through the test route. Our guide on [how many lessons you need before the G2](/blog/how-many-driving-lessons-before-g2/) goes into more detail.
 
-Here are our packages that newcomers book most often (prices include 13% HST):
+Here are our packages that newcomers book most often:
 
-| Package | Price | Total with HST |
-| --- | --- | --- |
-| G2: 1 hour lesson | $50 | $56.50 |
-| G2: 2 hours + road test | $200 | $226.00 |
-| G2: 5 hours + road test | $330 | $372.90 |
-| G: 2 hours + road test | $250 | $282.50 |
-| G: 3 hours + road test | $300 | $339.00 |
+| Package | Price |
+| --- | --- |
+| G2: 1 hour lesson | $50 |
+| G2: 2 hours + road test | $200 |
+| G2: 5 hours + road test | $330 |
+| G: 2 hours + road test | $250 |
+| G: 3 hours + road test | $300 |
 
 Road test packages include the use of our car on test day. If you do not own a car in Canada yet, that matters: see [renting a car for your road test](/blog/road-test-car-rental-ontario/). We offer free pick-up and drop-off in Ajax, Pickering, Whitby, Oshawa, Scarborough and North York.
 
