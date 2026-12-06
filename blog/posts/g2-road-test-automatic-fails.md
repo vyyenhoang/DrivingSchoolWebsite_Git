@@ -31,7 +31,7 @@ These are the actions our instructors see examiners treat as dangerous. One of t
 - **The examiner having to intervene,** by warning you or reaching for the wheel to prevent a collision.
 - **Hitting the curb hard or mounting it,** or touching another vehicle or object.
 - **Turning left into oncoming traffic** without a safe gap.
-- **Ignoring a school bus with its red lights flashing.**
+- **Ignoring a school bus with its red lights flashing.** See our guide to [school bus and school zone rules in Ontario](/blog/school-bus-school-zone-rules-ontario/).
 
 Notice the pattern: almost every item is about observation and judgment, not car control. Our [G2 road test guide](/blog/how-to-pass-g2-road-test/) explains how to build the scanning habits that prevent these errors.
 
