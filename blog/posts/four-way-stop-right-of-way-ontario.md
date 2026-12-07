@@ -63,7 +63,7 @@ During a power failure, traffic lights stop working. The handbook says to yield 
 
 ## Right-of-way when you are turning
 
-Turning drivers almost always yield: to oncoming traffic and pedestrians when you turn left, and to pedestrians and cyclists on your right when you turn right. Our step by step guide to [making a safe left turn on your road test](/blog/left-turns-road-test-ontario/) covers lanes and advance greens.
+Turning drivers almost always yield: to oncoming traffic and pedestrians when you turn left, and to pedestrians and cyclists on your right when you turn right. Our step by step guide to [making a safe left turn on your road test](/blog/left-turns-road-test-ontario/) covers lanes and advance greens. Roundabouts work differently: traffic already circulating has the right-of-way, as explained in our guide to [how to drive a roundabout](/blog/how-to-drive-roundabout-ontario/).
 
 ## Pedestrian crossovers and school crossings
 

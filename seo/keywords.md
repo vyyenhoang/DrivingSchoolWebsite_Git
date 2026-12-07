@@ -82,4 +82,4 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Night driving tips for new drivers in Ontario (night driving tips new drivers)
 - [x] Driving in the rain and fog: tips for new drivers (driving in rain tips)
 - [x] School zones, school buses and community safety zones in Ontario (school bus rules Ontario)
-- [ ] Roundabouts in Durham Region: how to drive them (how to drive a roundabout Ontario)
+- [x] Roundabouts in Durham Region: how to drive them (how to drive a roundabout Ontario)
