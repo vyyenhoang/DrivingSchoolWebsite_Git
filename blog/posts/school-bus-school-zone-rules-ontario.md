@@ -72,7 +72,7 @@ Other signs to know near schools:
 
 Yes. At a school crossing, or anywhere a crossing guard is present, you must stop and wait until the children **and** the crossing guard have crossed the entire road and are safely on the sidewalk. This applies to cyclists too. Rolling forward while the guard is still in the road is illegal and an easy way to fail a road test.
 
-The same "whole road" rule applies at pedestrian crossovers, the crossings marked with signs, pavement markings and sometimes overhead flashing lights. Our [four-way stop and right-of-way guide](/blog/four-way-stop-right-of-way-ontario/) covers the other intersections where you must yield.
+The same "whole road" rule applies at pedestrian crossovers, the crossings marked with signs, pavement markings and sometimes overhead flashing lights. Our guide to [pedestrian crossovers and crosswalks](/blog/pedestrian-crossovers-crosswalks-ontario/) explains how to spot one. Our [four-way stop and right-of-way guide](/blog/four-way-stop-right-of-way-ontario/) covers the other intersections where you must yield.
 
 ## What is a community safety zone?
 

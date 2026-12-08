@@ -83,3 +83,4 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Driving in the rain and fog: tips for new drivers (driving in rain tips)
 - [x] School zones, school buses and community safety zones in Ontario (school bus rules Ontario)
 - [x] Roundabouts in Durham Region: how to drive them (how to drive a roundabout Ontario)
+- [x] Pedestrian crossovers and crosswalks in Ontario (pedestrian crossover rules Ontario)
