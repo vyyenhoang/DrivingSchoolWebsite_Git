@@ -13,7 +13,7 @@ All of the rules below come from [ontario.ca](https://www.ontario.ca/page/get-g-
 
 ## What can you do with a G2 licence in Ontario?
 
-Compared with a G1, a G2 gives you a lot more freedom. Ontario says G2 drivers can drive:
+Compared with a G1 (see our [G1 licence rules](/blog/g1-licence-rules-ontario/)), a G2 gives you a lot more freedom. Ontario says G2 drivers can drive:
 
 - without another experienced driver in the car,
 - on all Ontario roads, including 400-series highways and high-speed expressways,
