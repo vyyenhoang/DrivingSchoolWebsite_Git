@@ -84,7 +84,7 @@ If you ever feel threatened by another driver, stay in your car with the doors l
 
 The handbook says tired drivers can be as impaired as drunk drivers. Warning signs include frequent yawning, trouble keeping your eyes open, drifting out of your lane and not remembering the last few kilometres. If you notice any of them, pull over somewhere safe and rest.
 
-Distraction is just as risky. In Ontario it is illegal to use a hand-held phone to text or dial while driving, including when you are stopped at a red light, except to call 911 in an emergency. Put your phone on silent and out of reach before you start the car. Penalties are steeper for G1 and G2 drivers, so check the current rules on ontario.ca.
+Distraction is just as risky. In Ontario it is illegal to use a hand-held phone to text or dial while driving, including when you are stopped at a red light, except to call 911 in an emergency. Put your phone on silent and out of reach before you start the car. Penalties are steeper for G1 and G2 drivers. Our guide to [distracted driving rules and penalties in Ontario](/blog/distracted-driving-rules-ontario/) lists the fines and suspensions.
 
 ## How defensive driving helps on your road test
 
