@@ -68,7 +68,7 @@ Winter asphalt usually looks grey and white. If the road ahead looks black and s
 
 ### See and be seen
 
-In poor visibility or whiteouts, turn on your full lighting system so others can see you. If conditions become dangerous, pull over somewhere safe and wait.
+In poor visibility or whiteouts, turn on your full lighting system so others can see you. If conditions become dangerous, pull over somewhere safe and wait. For sudden whiteouts on the highway, see our guide to [driving in snow squalls on the 401 and 412](/blog/snow-squall-driving-tips-ontario/).
 
 ## What do I do if my car starts to skid?
 
