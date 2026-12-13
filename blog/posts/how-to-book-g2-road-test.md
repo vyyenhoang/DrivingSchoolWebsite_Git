@@ -76,6 +76,8 @@ A few more limits to know:
 - If you have **cancelled or rescheduled 3 or more road tests in 6 months**, you must call DriveTest instead of using the website.
 - If your licence has **expired**, you cannot cancel or change appointments online.
 
+For the full step by step, including when you can keep your fee after missing a test, see our guide on [how to cancel or reschedule a road test](/blog/cancel-reschedule-road-test-drivetest/).
+
 ## How to find an earlier road test date
 
 DriveTest says its full time centres aim to have road tests available within 42 days, and it posts appointments up to six months ahead. Openings also appear through the month as other people cancel. To get an earlier date:

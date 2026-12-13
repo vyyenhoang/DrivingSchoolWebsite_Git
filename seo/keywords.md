@@ -88,5 +88,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Distracted driving and phone rules in Ontario (distracted driving penalty Ontario)
 - [x] Move over and slow down for emergency vehicles in Ontario (move over law Ontario)
 - [x] Driving in snow squalls on the 401 and 412 (snow squall driving tips)
-- [ ] How to cancel or reschedule a road test at DriveTest (reschedule road test Ontario)
+- [x] How to cancel or reschedule a road test at DriveTest (reschedule road test Ontario)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)
