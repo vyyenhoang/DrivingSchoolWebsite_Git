@@ -63,7 +63,7 @@ Every question comes from the **Official MTO Driver's Handbook**. You can read i
 
 A simple two week plan works for most people:
 
-1. **Days 1 to 3: signs.** Learn the shapes and colours first (octagon means stop, triangle means yield, diamond means warning), then the meaning of each sign. Signs are the easiest marks to lock in.
+1. **Days 1 to 3: signs.** Learn the shapes and colours first (octagon means stop, triangle means yield, diamond means warning), then the meaning of each sign. Our [Ontario road signs guide](/blog/ontario-road-signs-shapes-colours/) lays out every shape and colour in two tables. Signs are the easiest marks to lock in.
 2. **Days 4 to 8: rules of the road.** Read the chapters on intersections, right of way, school buses, emergency vehicles, passing, parking and speed limits. Take notes on any rule that has a number attached.
 3. **Days 9 to 10: G1 and G2 rules.** Know the conditions on your own licence: zero blood alcohol, no driving between midnight and 5 a.m., no 400-series highways, and an accompanying driver with at least four years of experience. Our [G2 licence rules guide](/blog/g2-licence-rules-ontario/) covers the next level.
 4. **Days 11 to 12: penalties.** Review demerit points and suspensions for new drivers. Our guide to [G1 and G2 demerit points](/blog/g1-g2-demerit-points-ontario/) puts them in one place.

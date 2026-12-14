@@ -89,4 +89,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Move over and slow down for emergency vehicles in Ontario (move over law Ontario)
 - [x] Driving in snow squalls on the 401 and 412 (snow squall driving tips)
 - [x] How to cancel or reschedule a road test at DriveTest (reschedule road test Ontario)
+- [x] Ontario road signs: what each shape and colour means (Ontario road signs meaning, G1 road signs; added 2026-12-14 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)
