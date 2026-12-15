@@ -90,4 +90,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Driving in snow squalls on the 401 and 412 (snow squall driving tips)
 - [x] How to cancel or reschedule a road test at DriveTest (reschedule road test Ontario)
 - [x] Ontario road signs: what each shape and colour means (Ontario road signs meaning, G1 road signs; added 2026-12-14 when the queue ran out)
+- [x] Zero tolerance: alcohol and cannabis rules for G1, G2 and drivers 21 and under (zero tolerance Ontario, G2 alcohol rules; added 2026-12-15 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)

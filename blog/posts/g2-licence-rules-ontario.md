@@ -44,7 +44,7 @@ Ontario lists these penalties for young and novice drivers who break zero tolera
 | Second time | 14 days | $350 | 16 hour treatment program |
 | Third time | 30 days | $450 | 16 hour treatment program and a 6 month ignition interlock |
 
-If you are convicted, the fine can be $60 to $1,000, and your licence can be suspended for a further 30 or 90 days or cancelled. A reinstatement fee also applies each time a licence is suspended. The simple answer: if you have had anything at all, do not drive.
+If you are convicted, the fine can be $60 to $1,000, and your licence can be suspended for a further 30 or 90 days or cancelled. A reinstatement fee also applies each time a licence is suspended. The simple answer: if you have had anything at all, do not drive. Our guide to [zero tolerance for alcohol and cannabis](/blog/zero-tolerance-alcohol-cannabis-ontario/) covers the full set of penalties.
 
 ## G2 passenger rules
 
