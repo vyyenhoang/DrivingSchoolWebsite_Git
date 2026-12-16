@@ -27,7 +27,7 @@ The handbook is also clear that signalling alone is not enough. Other drivers ex
 
 ## What is a blind spot, and why does a shoulder check matter?
 
-Your mirrors do not show everything beside and behind your car. The areas they miss are called blind spots. A car, a motorcycle or a cyclist can sit in one of those spots and be completely invisible in your mirrors.
+Your mirrors do not show everything beside and behind your car. The areas they miss are called blind spots. A car, a motorcycle or a cyclist can sit in one of those spots and be completely invisible in your mirrors. Cyclists are the easiest to miss, which is why our guide to [sharing the road with cyclists](/blog/sharing-road-with-cyclists-ontario/) puts the shoulder check at the centre of every right turn.
 
 The only way to see into a blind spot is to turn your head and look over your shoulder. That quick look is what instructors and examiners call a **shoulder check**. The handbook tells drivers to check their mirrors every five seconds or so and to check blind spots by turning their head, so this is not a road test trick. It is a habit you will use for the rest of your driving life.
 
