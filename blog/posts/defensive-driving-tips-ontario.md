@@ -54,7 +54,7 @@ Space is not only about the car ahead. Leave room behind and to both sides so yo
 - **Keep others out of yours.** If someone is sitting in your blind spot, adjust your speed slightly so they are visible or ahead of you.
 - **Slow down for conditions.** Drive below the posted limit in bad weather, heavy traffic and construction zones.
 
-On the highway, space management matters even more. Our [Highway 401 merging tips](/blog/highway-401-merging-tips/) cover gaps, lane choice and trucks at highway speed.
+On the highway, space management matters even more. Our [Highway 401 merging tips](/blog/highway-401-merging-tips/) cover gaps, lane choice and trucks at highway speed. And if a collision does happen, our guide on [what to do after a car accident in Ontario](/blog/what-to-do-after-car-accident-ontario/) walks you through each step.
 
 ## Tip 4: Communicate before you act
 
