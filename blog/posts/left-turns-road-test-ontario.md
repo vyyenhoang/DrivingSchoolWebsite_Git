@@ -52,7 +52,7 @@ Ontario intersections use a few different signals for left turns. According to t
 - **Yellow light:** the red is about to appear. Stop if you can do so safely; otherwise, go with caution.
 - **Red light:** stop. The only left turn allowed on a red light is from a one-way road onto a one-way road, after a complete stop and once the way is clear.
 
-An advance green does not last long. Do not rush into the intersection just to catch it. Smooth and safe matters more to an examiner than saving 30 seconds.
+An advance green does not last long. Do not rush into the intersection just to catch it. Smooth and safe matters more to an examiner than saving 30 seconds. For flashing reds, blank signals and every other light, see our guide to [Ontario traffic lights](/blog/ontario-traffic-lights-flashing-green-arrows/).
 
 ## What is a two-way left-turn lane?
 

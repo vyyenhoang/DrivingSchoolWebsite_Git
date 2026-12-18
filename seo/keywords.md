@@ -93,4 +93,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Zero tolerance: alcohol and cannabis rules for G1, G2 and drivers 21 and under (zero tolerance Ontario, G2 alcohol rules; added 2026-12-15 when the queue ran out)
 - [x] Sharing the road with cyclists: one-metre passing law, bike lanes and right turns (sharing the road with cyclists Ontario, one metre passing law; added 2026-12-16 when the queue ran out)
 - [x] What to do after a car accident in Ontario: police reporting, Steer it Clear it, information exchange (what to do after a car accident Ontario, when to report a collision Ontario; added 2026-12-17 when the queue ran out)
+- [x] Ontario traffic lights: flashing green, advance and protected left arrows, flashing red, blank signals (Ontario traffic lights meaning, flashing green light Ontario; added 2026-12-18 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)
