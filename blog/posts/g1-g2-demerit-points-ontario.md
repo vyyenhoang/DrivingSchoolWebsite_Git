@@ -101,7 +101,7 @@ This means a single 4 point ticket can suspend a G2 driver for 30 days, even tho
 
 Most demerit points come from a handful of habits. These are the ones we work on most in lessons:
 
-- **Watch your speed on arterial roads.** Roads like Kingston Road, Sheppard Avenue and Highway 2 change speed limits often. Speeding by 30 km/h or more is 4 points and can trigger an escalating penalty.
+- **Watch your speed on arterial roads.** Roads like Kingston Road, Sheppard Avenue and Highway 2 change speed limits often. Speeding by 30 km/h or more is 4 points and can trigger an escalating penalty. Our guide to [speeding and stunt driving penalties](/blog/speeding-stunt-driving-penalties-ontario/) explains the fines and when speed becomes stunt driving.
 - **Come to a full stop.** Rolling through a stop sign is 3 points and a common road test fail. Our [defensive driving tips](/blog/defensive-driving-tips-ontario/) cover how to scan intersections properly.
 - **Leave space.** Following too closely is 4 points. Keep at least a two second gap, more on the highway or in bad weather.
 - **Yield at crossovers.** Pedestrian crossovers carry 4 points if you fail to stop. Stop and wait until people have completely crossed the road.

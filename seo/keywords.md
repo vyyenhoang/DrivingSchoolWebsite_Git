@@ -94,4 +94,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Sharing the road with cyclists: one-metre passing law, bike lanes and right turns (sharing the road with cyclists Ontario, one metre passing law; added 2026-12-16 when the queue ran out)
 - [x] What to do after a car accident in Ontario: police reporting, Steer it Clear it, information exchange (what to do after a car accident Ontario, when to report a collision Ontario; added 2026-12-17 when the queue ran out)
 - [x] Ontario traffic lights: flashing green, advance and protected left arrows, flashing red, blank signals (Ontario traffic lights meaning, flashing green light Ontario; added 2026-12-18 when the queue ran out)
+- [x] Speeding and stunt driving in Ontario: speed limits, fines per km/h, demerit points, stunt driving and street racing penalties (stunt driving Ontario, speeding fines Ontario; added 2026-12-19 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)
