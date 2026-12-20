@@ -20,6 +20,8 @@ The handbook singles out four signs that each have their own shape. Learn these 
 | X-shaped | Railway crossing | White background, red outline | Tracks cross the road. Slow down, look both ways and be ready to stop. |
 | Five-sided | School zone | Fluorescent yellow-green, black symbols | A school zone is ahead. Slow down and watch for children. |
 
+At a railway crossing, if a train is coming you must stop at least 5 metres from the nearest rail or gate. Our guide to [railway crossing rules in Ontario](/blog/railway-crossing-rules-ontario/) covers gates, signals and what to do if you stall on the tracks.
+
 ## Where exactly do you stop at a stop sign?
 
 This is a classic knowledge test question and a common mistake on road tests. The handbook gives a clear order:
