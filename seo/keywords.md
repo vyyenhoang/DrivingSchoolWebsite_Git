@@ -96,4 +96,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Ontario traffic lights: flashing green, advance and protected left arrows, flashing red, blank signals (Ontario traffic lights meaning, flashing green light Ontario; added 2026-12-18 when the queue ran out)
 - [x] Speeding and stunt driving in Ontario: speed limits, fines per km/h, demerit points, stunt driving and street racing penalties (stunt driving Ontario, speeding fines Ontario; added 2026-12-19 when the queue ran out)
 - [x] Railway crossings in Ontario: where to stop, gates and signals, second trains, stalled vehicles, buses, demerit points (railway crossing rules Ontario, how far to stop from railway tracks; added 2026-12-20 when the queue ran out)
+- [x] Seat belt and child car seat rules in Ontario: demerit points, booster seat limits, novice seat belt rule, children in front seats (seat belt rules Ontario, booster seat age Ontario; added 2026-12-21 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)

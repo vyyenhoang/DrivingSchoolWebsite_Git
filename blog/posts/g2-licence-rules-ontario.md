@@ -48,7 +48,7 @@ If you are convicted, the fine can be $60 to $1,000, and your licence can be sus
 
 ## G2 passenger rules
 
-Every G2 driver must carry only as many passengers as there are working seatbelts. No exceptions.
+Every G2 driver must carry only as many passengers as there are working seatbelts. No exceptions. For how to wear a belt properly and which car seat or booster seat a child needs, see our guide to [seat belt and child car seat rules in Ontario](/blog/seat-belt-child-car-seat-rules-ontario/).
 
 If you are **19 or under**, there is an extra rule between midnight and 5 a.m.:
 
