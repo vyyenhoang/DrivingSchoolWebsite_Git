@@ -77,7 +77,7 @@ Parallel parking well is only half of it. You also need to choose a legal spot. 
 - Within 15 metres of the nearest rail of a level railway crossing
 - In a way that blocks a sidewalk, crosswalk, driveway or another parked vehicle
 
-On a hill, turn your front wheels toward the curb when facing downhill, and away from the curb (toward the road) when facing uphill with a curb. That way the curb stops the car if it rolls.
+On a hill, turn your front wheels toward the curb when facing downhill, and away from the curb (toward the road) when facing uphill with a curb. That way the curb stops the car if it rolls. Our guide to [parking on a hill and no parking rules](/blog/hill-parking-no-parking-rules-ontario/) covers slopes without a curb and what each sign means.
 
 ## Practise with a Public Star instructor
 
