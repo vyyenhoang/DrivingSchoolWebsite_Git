@@ -64,7 +64,7 @@ It also says to avoid weaving and unnecessary lane changes. Spending a few secon
 
 Passing is just a lane change with a few extra steps. Signal left, check that the way is clear ahead and behind, then move out. To return, signal right and wait until you can see the entire front of the vehicle you passed in your inside mirror before you move back. That stops you from cutting the other driver off.
 
-If someone is passing you, do not speed up. The handbook says this is unlawful and dangerous. If the driver you are trying to pass speeds up, do not race them; go back to your original lane.
+If someone is passing you, do not speed up. The handbook says this is unlawful and dangerous. If the driver you are trying to pass speeds up, do not race them; go back to your original lane. Our guide to [passing rules in Ontario](/blog/passing-rules-yellow-lines-ontario/) explains yellow lines, passing on the right and using the shoulder.
 
 ## Lane changes on the highway (G road test)
 
