@@ -77,7 +77,7 @@ You will not get to choose the spot on the test, but in everyday driving the han
 - On or near a railway crossing or a hilltop
 - Near a bridge or tunnel that blocks your view
 
-The handbook also says the simplest and safest way to turn around is often to drive around the block.
+The handbook also says the simplest and safest way to turn around is often to drive around the block. On a wider road, a U-turn may be an option; our guide to [U-turn rules in Ontario](/blog/u-turn-rules-ontario/) explains where it is illegal.
 
 ## Common mistakes and how to fix them
 
