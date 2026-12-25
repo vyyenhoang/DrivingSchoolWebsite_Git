@@ -100,4 +100,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Parking on a hill and no parking rules in Ontario: wheel direction, distances from hydrants and corners, no parking vs no standing vs no stopping (parking on a hill Ontario, how far to park from a fire hydrant Ontario; added 2026-12-22 when the queue ran out)
 - [x] Passing rules in Ontario: solid and broken yellow lines, where passing is not allowed, passing on the right and on the shoulder (passing rules Ontario, solid yellow line Ontario; added 2026-12-23 when the queue ran out)
 - [x] U-turn rules in Ontario: where U-turns are illegal, the 150 metre visibility rule, divided roads, demerit points (U-turn rules Ontario, are U-turns legal in Ontario; added 2026-12-24 when the queue ran out)
+- [x] HOV lane rules in Ontario: new peak hours from January 1, 2027, who can use the lanes, entering and exiting, fines and demerit points (HOV lane rules Ontario, HOV lane hours Ontario 2027; added 2026-12-25 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)

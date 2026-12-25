@@ -62,7 +62,7 @@ To check your gap, pick a sign or pole ahead. When the car in front passes it, c
 
 ### Collector and express lanes
 
-Through Toronto and Scarborough, the 401 splits into **collector** and **express** lanes. The collectors have more exits; the express lanes have fewer exits and are better for longer trips. You can only switch between them at marked transfers, so read the overhead signs early and know which side your exit is on before you get on the highway. If you are not sure, the collectors are usually the safer choice for a new driver.
+Through Toronto and Scarborough, the 401 splits into **collector** and **express** lanes. The collectors have more exits; the express lanes have fewer exits and are better for longer trips. You can only switch between them at marked transfers, so read the overhead signs early and know which side your exit is on before you get on the highway. If you are not sure, the collectors are usually the safer choice for a new driver. West of Toronto, parts of the 401 also have a carpool lane on the far left; our guide to [HOV lane rules in Ontario](/blog/hov-lane-rules-ontario/) explains who can use it and the new hours for 2027.
 
 ### Sharing the road with trucks
 
