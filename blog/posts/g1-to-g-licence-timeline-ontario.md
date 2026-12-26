@@ -21,7 +21,7 @@ Ontario says that for most people the two-step process takes about 20 months. He
 
 So the fastest route is 8 months on a G1 with a government-approved course, then 12 months on a G2: 20 months in total. Without a course, the minimum is 12 plus 12, so plan on at least 24 months from G1 to G.
 
-The five year limit is the one people forget. Ontario says you have up to five years to finish the whole process, and if you do not get your full G licence in that time, you need to start over. If your G2 is getting close to that date, book your G test early so a cancellation or a failed attempt does not push you past it.
+The five year limit is the one people forget. Ontario says you have up to five years to finish the whole process, and if you do not get your full G licence in that time, you need to start over. If your G2 is getting close to that date, book your G test early so a cancellation or a failed attempt does not push you past it. If the date is already close, our guide on [what to do when a G2 licence is expiring](/blog/g1-g2-licence-expiring-ontario/) explains how to requalify for five more years.
 
 ## Step 1: getting your G1
 
