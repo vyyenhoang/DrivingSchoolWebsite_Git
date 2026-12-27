@@ -102,4 +102,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] U-turn rules in Ontario: where U-turns are illegal, the 150 metre visibility rule, divided roads, demerit points (U-turn rules Ontario, are U-turns legal in Ontario; added 2026-12-24 when the queue ran out)
 - [x] HOV lane rules in Ontario: new peak hours from January 1, 2027, who can use the lanes, entering and exiting, fines and demerit points (HOV lane rules Ontario, HOV lane hours Ontario 2027; added 2026-12-25 when the queue ran out)
 - [x] G1 or G2 licence expiring or expired in Ontario: requalifying, extensions, starting over (G2 licence expired Ontario, renew G2 licence Ontario; added 2026-12-26 when the queue ran out)
+- [x] Vision test and glasses rules in Ontario: 20/50 standard, visual field, adding or removing a glasses condition, vision waiver (G1 vision test Ontario, eyesight requirements to drive Ontario; added 2026-12-27 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)

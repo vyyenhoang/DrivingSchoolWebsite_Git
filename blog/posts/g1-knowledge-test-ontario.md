@@ -51,7 +51,7 @@ Bring **original identification that shows your legal name and date of birth**. 
 - A study permit or work permit
 - An Ontario Photo Card
 
-See the full list on Ontario's [get a G driver's licence page](https://www.ontario.ca/page/get-g-drivers-licence-new-drivers) before you go. Also bring your glasses or contacts if you wear them, since you take the vision test at the same visit, and a way to pay the fee.
+See the full list on Ontario's [get a G driver's licence page](https://www.ontario.ca/page/get-g-drivers-licence-new-drivers) before you go. Also bring your glasses or contacts if you wear them, since you take the [vision test](/blog/vision-test-glasses-rules-ontario/) at the same visit, and a way to pay the fee.
 
 ## Can I take the G1 test in my language?
 

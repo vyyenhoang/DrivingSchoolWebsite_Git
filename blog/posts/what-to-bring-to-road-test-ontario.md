@@ -30,7 +30,7 @@ Print the confirmation email you got when you booked, since DriveTest lists it a
 
 ## Glasses or contact lenses
 
-If you need corrective lenses to drive, wear them for the test. If you wear contacts, a spare pair of glasses is a smart backup.
+If you need corrective lenses to drive, wear them for the test. If you wear contacts, a spare pair of glasses is a smart backup. Our guide to the [vision standard and glasses rules](/blog/vision-test-glasses-rules-ontario/) explains how to add or remove the condition on your licence.
 
 ## What the car needs on test day
 
