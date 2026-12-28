@@ -24,7 +24,7 @@ That is the whole official list. Everything else in this guide is about making s
 
 ## Your licence and confirmation email
 
-Bring the driver's licence you are testing on: your G1 if you are taking the G2 test, or your G2 if you are taking the G test. Check the expiry date the week before. DriveTest says novice drivers may not book a road test after their licence expiry date, and you can only keep taking tests while your licence is valid.
+Bring the driver's licence you are testing on: your G1 if you are taking the G2 test, or your G2 if you are taking the G test. Check the expiry date the week before. DriveTest says novice drivers may not book a road test after their licence expiry date, and you can only keep taking tests while your licence is valid. If your card is missing, see our guide to [replacing a lost licence](/blog/lost-drivers-licence-change-address-ontario/) right away.
 
 Print the confirmation email you got when you booked, since DriveTest lists it as an item to bring.
 

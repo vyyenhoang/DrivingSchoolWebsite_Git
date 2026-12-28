@@ -23,7 +23,7 @@ So do not guess. Take out your card and read the expiry date today.
 
 Not the way a full G driver does. Someone with a full G renews every five years, online or at ServiceOntario, for $90. A G1 or G2 can only be extended for another five years by **requalifying**, which means passing a test and paying the five-year licensing fee.
 
-The handbook says a notice goes out to G1 and G2 drivers before their licence expires to explain the options. Do not rely on it, especially if you have moved. You must report a new address to the ministry within six days.
+The handbook says a notice goes out to G1 and G2 drivers before their licence expires to explain the options. Do not rely on it, especially if you have moved. You must [report a new address to the ministry within six days](/blog/lost-drivers-licence-change-address-ontario/).
 
 ## What are your options before a G1 or G2 expires?
 
