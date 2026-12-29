@@ -34,7 +34,7 @@ Stopping past the line and into the crosswalk is a common road test mistake. Our
 
 ## Can you turn right on a red light in Ontario?
 
-Yes, unless a sign tells you not to. You must first come to a **complete stop** and wait until the way is clear, including pedestrians in the crosswalk. A rolling right turn on red is still a red light violation, and examiners watch for it.
+Yes, unless a sign tells you not to. You must first come to a **complete stop** and wait until the way is clear, including pedestrians in the crosswalk. A rolling right turn on red is still a red light violation, and examiners watch for it. Our [right turn guide](/blog/right-turns-road-test-ontario/) covers where to stop and which lane to finish in.
 
 You may also turn **left on a red** in one situation: when you are moving from a one-way road onto another one-way road. The same rule applies: complete stop first, then go only when it is clear.
 

@@ -89,7 +89,7 @@ Start in quiet residential areas, then work up to multi-lane intersections with 
 3. Multi-lane roads with left-turn lanes and advance greens.
 4. Busy plazas and two-way left-turn lanes.
 
-If you are preparing for your test near a specific centre, our guides to [Metro East DriveTest](/blog/metro-east-drivetest-tips/) and [Oshawa DriveTest](/blog/oshawa-drivetest-tips/) describe the type of roads around each one. You can also read our full guide on [how to pass the G2 road test](/blog/how-to-pass-g2-road-test/).
+If you are preparing for your test near a specific centre, our guides to [Metro East DriveTest](/blog/metro-east-drivetest-tips/) and [Oshawa DriveTest](/blog/oshawa-drivetest-tips/) describe the type of roads around each one. For the other direction, see [how to make a right turn, including right on red](/blog/right-turns-road-test-ontario/). You can also read our full guide on [how to pass the G2 road test](/blog/how-to-pass-g2-road-test/).
 
 ## Lessons focused on intersections
 
