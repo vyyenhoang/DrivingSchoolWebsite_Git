@@ -105,4 +105,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Vision test and glasses rules in Ontario: 20/50 standard, visual field, adding or removing a glasses condition, vision waiver (G1 vision test Ontario, eyesight requirements to drive Ontario; added 2026-12-27 when the queue ran out)
 - [x] Lost, stolen or damaged driver's licence and address changes in Ontario: ServiceOntario steps, $35.75 fee, temporary licence, six day rule (lost driver's licence Ontario, change address driver's licence Ontario; added 2026-12-28 when the queue ran out)
 - [x] Right turns and right on red in Ontario: step by step, where to stop, which lane to finish in, fines and demerit points (right turn on red Ontario, right turn road test Ontario; added 2026-12-29 when the queue ran out)
+- [x] Buying a first used car in Ontario: UVIP, safety standards certificate, 13% tax, permit and plate fees, 6 day registration rule (buying a used car in Ontario, first car Ontario; added 2026-12-30 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)

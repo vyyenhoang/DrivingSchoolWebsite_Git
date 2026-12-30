@@ -56,7 +56,7 @@ All insurance companies in Ontario must offer a discount if you put winter tires
 
 ### 7. Choose the car carefully
 
-FSRA notes that a vehicle with a high theft rate costs more to insure, and that good security features can help. Before you buy, get insurance quotes on the exact models you are considering. A car that looks cheaper at the dealership can cost more once insurance is added.
+FSRA notes that a vehicle with a high theft rate costs more to insure, and that good security features can help. Before you buy, get insurance quotes on the exact models you are considering. A car that looks cheaper at the dealership can cost more once insurance is added. Our guide to [buying your first used car in Ontario](/blog/buying-first-used-car-ontario/) covers the paperwork, tax and safety certificate.
 
 ### 8. Look at deductibles and coverage
 
