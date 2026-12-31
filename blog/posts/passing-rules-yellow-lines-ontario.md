@@ -66,7 +66,7 @@ Yes, in some situations. Most passing is done on the left, but the handbook allo
 - on multi-lane roads
 - on one-way roads
 - when overtaking a left-turning vehicle
-- when overtaking a streetcar, which you must pass on the right unless you are on a one-way road
+- when overtaking a streetcar, which you must pass on the right unless you are on a one-way road (see our guide to [driving near streetcars and buses](/blog/streetcar-bus-lane-rules-ontario/))
 
 It can be riskier than passing on the left. If you are in the far left lane behind a slower driver, the handbook says to wait for them to move right. If you swing right suddenly, they may move over at the same moment.
 

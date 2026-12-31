@@ -81,7 +81,7 @@ Power can go out in any season, so it is worth knowing this rule before you need
 
 ## What is a transit priority signal?
 
-Some intersections have a round signal above the regular lights showing a **white vertical bar** on a dark background. It lets transit vehicles go straight or turn while all conflicting traffic faces a red. Drivers and pedestrians must yield to the transit vehicle. If you see the white bar, it is not your turn, even if you feel the bus is in your way.
+Some intersections have a round signal above the regular lights showing a **white vertical bar** on a dark background. It lets transit vehicles go straight or turn while all conflicting traffic faces a red. Drivers and pedestrians must yield to the transit vehicle. If you see the white bar, it is not your turn, even if you feel the bus is in your way. Our guide to [driving near streetcars and buses](/blog/streetcar-bus-lane-rules-ontario/) covers open doors, bus bays and red lanes.
 
 ## Common traffic light mistakes on a road test
 
