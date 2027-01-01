@@ -1,6 +1,6 @@
 # Public Star Driving School: full site content
 
-Source: https://publicstardrivingschool.com/ . Generated 2026-12-31. Prices are in Canadian dollars.
+Source: https://publicstardrivingschool.com/ . Generated 2027-01-01. Prices are in Canadian dollars.
 
 Public Star Driving School is an MTO-approved driving school in Ajax, Ontario, Canada, offering one-on-one G2 and G driving lessons, road test packages and the Beginner Driver Education (BDE) course with free pick-up and drop-off in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa. G2 lessons start at $50/hour and G lessons at $60/hour.
 
@@ -64,6 +64,136 @@ A: No payment is required to request a booking. We'll confirm your schedule firs
 
 Q: Can I book my DriveTest appointment through you?
 A: Yes. We'll help you find and book an available road test slot at the DriveTest centre closest to you.
+
+---
+
+# What to Do If Your Car Breaks Down on the Highway in Ontario, Including Brake Failure and Tire Blowouts
+
+URL: https://publicstardrivingschool.com/blog/car-breaks-down-highway-ontario/
+Published: 2027-01-01. Updated: 2027-01-01.
+
+Quick answer: If your car has trouble on an Ontario highway, turn on your hazard lights, ease off the gas and pull onto the nearest shoulder before it stalls. Stay inside with the doors locked. Call 911 if it is an emergency or you are stuck in a travelled lane. If you are safely stopped in a restricted towing zone, which includes Highway 401 from Highway 400 to Highway 412, call 511 for a tow. Anywhere else, call a towing company directly.
+
+A warning light comes on, the engine loses power, and you are in the middle lane of the 401 in Pickering. You have a few seconds to make good choices, so it helps to know the steps before you need them.
+
+This guide follows the MTO Driver's Handbook (https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies) and Ontario's pages on the Tow Zone Program (https://www.ontario.ca/page/tow-zone-program) and your towing rights (https://www.ontario.ca/page/know-your-rights-when-getting-tow), all checked on January 1, 2027.
+
+## What should you do if your car breaks down on the highway?
+
+Act at the first sign of trouble. Do not wait for the car to stall.
+
+1. Check your mirrors and turn on your hazard lights.
+2. Take your foot off the gas and move to the nearest shoulder as quickly as you safely can. If the car still runs well enough and it is safe, you can take the next exit instead.
+3. Never stop in a driving lane if you have any way to avoid it.
+4. Note where you are. Look for the last exit, the direction you are travelling and any nearby signs.
+5. Call for help. The next section covers which number to use.
+6. Wait inside with the doors locked.
+
+Leave the hood down. The handbook says not to raise it. The province also says not to repair your car or change a flat tire on the highway.
+
+### Should you stay in the car or get out?
+
+On the highway, Ontario prefers that you stay inside. If you must get out, use the door away from traffic if possible and watch for oncoming vehicles. Never stand directly in front of or behind your car, because you could be hit if another driver strikes it.
+
+## Should you call 511 or 911?
+
+It depends on where you have stopped.
+
+| Your situation | Who to call |
+| --- | --- |
+| Any emergency | 911 |
+| Stuck in a travelled lane and cannot move somewhere safe | 911 |
+| Safely stopped in a restricted towing zone | 511, then the Tow Zone Program option |
+| Safely stopped anywhere else | A towing company or your roadside assistance provider, not 511 |
+
+You can use your phone once your car is stopped off the road and out of the way of traffic. While you are still moving, Ontario's distracted driving rules (/blog/distracted-driving-rules-ontario/) apply, although calling 911 is allowed.
+
+## Where are the restricted towing zones near Durham and Scarborough?
+
+In a restricted towing zone, only the towing company under contract with the province can remove your car. Ontario lists 15 of these zones. The ones our students are most likely to drive through are:
+
+- Highway 401 from Highway 400 to Highway 404 (North York)
+- Highway 401 from Highway 404 to Morningside Avenue (Scarborough)
+- Highway 401 from Morningside to Highway 412 (Scarborough, Pickering, Ajax and part of Whitby)
+- Highway 404 from Highway 401 to Major Mackenzie Drive
+
+So if you break down on the 401 in Ajax and are safely on the shoulder, 511 is the number to remember. The Highway 401 zones end at Highway 412 in the east, so Oshawa is outside them. Check the Ontario 511 map for the current boundaries.
+
+### Can you use CAA or another roadside plan in a tow zone?
+
+Yes, if your provider is authorized by the Ministry of Transportation and all of these are true:
+
+- your car stopped working and was not in a collision
+- you are safely on the right-hand shoulder
+- you are in a car, pick-up, SUV, minivan or other light vehicle of 4,500 kg or less
+
+On the left shoulder, in a live lane or after a collision, only the contracted company may respond. Ask your provider now whether it is authorized, before you need it.
+
+## What are your rights when you get a tow in Ontario?
+
+Unless police or another official order the tow, a company needs your consent. Before your car moves, the driver must give you:
+
+- their maximum rates
+- a list of your rights as a customer
+- a consent form with the operator's name, the tow driver's certificate number and the destination you chose
+
+Do not sign a blank form. Without your consent, they cannot charge you for towing. You can ask for an itemized invoice before you pay, and choose credit, debit or cash.
+
+Outside a restricted zone, you choose the company. Inside one, you can choose the towing service and destination once your car is out of the zone, unless police direct otherwise. Some of the consent and invoice rules do not apply to free or prepaid tows, such as those through an auto club.
+
+## What should you do if your brakes fail?
+
+Total brake failure is very rare in modern vehicles, but the steps are simple:
+
+1. Pump the brake pedal. This may bring back pressure for a moment.
+2. If that fails, apply the parking brake gently but firmly while holding the release button, so you can control how hard it grips.
+3. Once stopped, do not drive away. Call for help.
+
+The handbook's advice describes a hand-operated parking brake with a release button. Many newer cars have an electronic switch instead, so read your owner's manual to learn how yours works in an emergency.
+
+## What should you do if a tire blows out?
+
+Expect strong vibration and a pull on the steering wheel. Stay calm and:
+
+1. Take your foot off the gas to slow down.
+2. Steer firmly in the direction you want to go.
+3. Bring the car to a stop off the road.
+
+## What if the gas pedal sticks or the headlights go out?
+
+Gas pedal: try to lift it by slipping your foot underneath. Never reach down with your hands while moving. If it stays stuck, turn on your hazard lights, shift to neutral and stop as soon as you safely can, preferably off the road. Then turn off the ignition and call for help.
+
+Headlights: check the switch first. If they stay out, turn on your hazard lights and stop safely off the road. Driving at night without lights is dangerous and illegal. Our night driving tips (/blog/night-driving-tips-new-drivers/) cover the checks to do before you leave.
+
+Wheels off the pavement: grip the wheel firmly, ease off the gas and avoid heavy braking. Steer back toward the pavement once the car is under control.
+
+## How can you prepare before a winter drive?
+
+Charge your phone, pack a blanket and warm clothes, check your tires, lights and fuel, and save your roadside assistance number. Our winter driving tips (/blog/winter-driving-tips-new-drivers/) include a full emergency kit. If the problem was a crash rather than a breakdown, follow our guide on what to do after a car accident (/blog/what-to-do-after-car-accident-ontario/).
+
+## Practise the calm part with an instructor
+
+The handbook suggests that new drivers practise a parking brake emergency stop under controlled conditions with a qualified instructor. Ask about it at your next lesson, along with pulling over smoothly and reading highway signs.
+
+Public Star teaches one-on-one in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, with free pick-up and drop-off. A 1 hour G2 lesson is $50 and a 1 hour G lesson is $60. See the packages and book online (/#packages).
+
+## Frequently asked questions
+
+### Who do I call if my car breaks down on the 401?
+
+Call 911 in an emergency or if you are stuck in a travelled lane. If you are safely stopped in a restricted towing zone, call 511 and choose the Tow Zone Program option. Elsewhere, call a towing company or your roadside provider.
+
+### Should I stay in my car if it breaks down on the highway?
+
+Yes, in most cases. Ontario says it is preferred that you stay inside. If you must get out, watch for traffic and never stand directly in front of or behind the car.
+
+### Can a tow truck take my car without my permission?
+
+Not usually. Your consent is required unless the tow is started by police or another authorized official, for example if you are parked illegally.
+
+### Do other drivers have to move over for me?
+
+The law requires drivers to slow down, and move over when it is safe, for stopped emergency vehicles, tow trucks and work-related vehicles with their lights flashing. Do not count on it while you wait alone with only your hazard lights on. See our move over law guide (/blog/move-over-law-ontario/).
 
 ---
 
@@ -785,13 +915,13 @@ You cannot renew it, and you start again with the tests and fees. Before it expi
 # HOV Lane Rules in Ontario: Who Can Use Them and the New 2027 Hours
 
 URL: https://publicstardrivingschool.com/blog/hov-lane-rules-ontario/
-Published: 2026-12-25. Updated: 2026-12-25.
+Published: 2026-12-25. Updated: 2027-01-01.
 
-Quick answer: Ontario's HOV lanes are for vehicles with at least two people, plus some exceptions such as motorcycles, buses, licensed taxis and vehicles with green plates. Until the end of 2026 the rule applies 24 hours a day. Starting January 1, 2027 it applies only during peak hours: Monday to Friday from 6 a.m. to 10 a.m. and 2 p.m. to 8 p.m., and Saturday and Sunday from 9 a.m. to 9 p.m. Improper use can bring a $110 fine and 3 demerit points.
+Quick answer: Ontario's HOV lanes are for vehicles with at least two people, plus some exceptions such as motorcycles, buses, licensed taxis and vehicles with green plates. Since January 1, 2027 the rule applies only during peak hours: Monday to Friday from 6 a.m. to 10 a.m. and 2 p.m. to 8 p.m., and Saturday and Sunday from 9 a.m. to 9 p.m. Improper use can bring a $110 fine and 3 demerit points.
 
-You are alone in the car on Highway 404, traffic is crawling, and the lane on the far left is wide open. There is a white diamond painted on it. Can you use it? Until now the answer for most solo drivers has been no, at any hour. On January 1, 2027, that changes.
+You are alone in the car on Highway 404, traffic is crawling, and the lane on the far left is wide open. There is a white diamond painted on it. Can you use it? Until the end of 2026 the answer for most solo drivers was no, at any hour. On January 1, 2027, that changed.
 
-The rules below come from ontario.ca's HOV lanes page (https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes) and Ontario Regulation 620/05 (https://www.ontario.ca/laws/regulation/050620), checked on December 25, 2026.
+The rules below come from ontario.ca's HOV lanes page (https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes) and Ontario Regulation 620/05 (https://www.ontario.ca/laws/regulation/050620), checked on January 1, 2027.
 
 ## What is an HOV lane?
 
@@ -805,14 +935,14 @@ You can recognize one by:
 
 ## What are the HOV lane hours in Ontario in 2027?
 
-From January 1, 2027, the restrictions apply during peak hours only:
+Since January 1, 2027, the restrictions apply during peak hours only:
 
 | Day | HOV rules apply | Open to all drivers |
 | --- | --- | --- |
 | Monday to Friday | 6 a.m. to 10 a.m. and 2 p.m. to 8 p.m. | All other times |
 | Saturday and Sunday | 9 a.m. to 9 p.m. | All other times |
 
-Until the end of December 31, 2026, the lanes stay restricted 24 hours a day, seven days a week. If you are driving alone over the holidays, stay out of the HOV lane unless your vehicle is on the exceptions list below.
+Before that date, the lanes were restricted 24 hours a day, seven days a week. If you are driving alone during peak hours, stay out of the HOV lane unless your vehicle is on the exceptions list below.
 
 The regulation defines peak hours by the day of the week and does not list an exception for statutory holidays. The safe approach is to treat a holiday Monday like any other Monday.
 
@@ -898,7 +1028,7 @@ Lane choice, reading overhead signs and planning an exit early are all skills yo
 
 ### Can I drive alone in the HOV lane in Ontario?
 
-From January 1, 2027, yes, outside peak hours. During peak hours you need a second person, unless you drive an exempt vehicle such as a motorcycle or a car with green plates, or hold a HOT permit where those are accepted.
+Yes, outside peak hours, since January 1, 2027. During peak hours you need a second person, unless you drive an exempt vehicle such as a motorcycle or a car with green plates, or hold a HOT permit where those are accepted.
 
 ### Does a baby or child count as a passenger in an HOV lane?
 
@@ -906,7 +1036,7 @@ Yes. The regulation asks for at least two persons occupying seating positions an
 
 ### Are HOV lanes open to everyone on weekends?
 
-Not all day. From January 1, 2027, the two person rule applies on Saturdays and Sundays from 9 a.m. to 9 p.m. Outside those hours, anyone can use the lanes.
+Not all day. The two person rule applies on Saturdays and Sundays from 9 a.m. to 9 p.m. Outside those hours, anyone can use the lanes.
 
 ### How many demerit points do you get for an HOV lane ticket?
 
@@ -1876,7 +2006,7 @@ Most collisions new drivers deal with are small. Here is what Ontario expects:
 4. Exchange information with anyone whose vehicle was damaged (see the table below).
 5. Get the names, addresses and phone numbers of all witnesses.
 6. Take photos of the scene if you have a phone camera and it is safe to do so.
-7. If your car must be towed, get the name and licence number of the tow truck operator or company, and make sure you know where your car is being taken.
+7. If your car must be towed, get the name and licence number of the tow truck operator or company, and make sure you know where your car is being taken. Our guide to highway breakdowns and towing rights (/blog/car-breaks-down-highway-ontario/) explains who to call and what you must be shown before you sign.
 8. Contact your insurance company as soon as possible if you intend to make a claim.
 
 Moving off the road quickly matters most on highways. If you are still building confidence at highway speed, our guide to merging onto Highway 401 (/blog/highway-401-merging-tips/) covers how to get on and off safely, including using the shoulder.
@@ -2533,15 +2663,15 @@ Following tail lights can help you keep your lane, but leave a big gap. If that 
 # Ontario's Move Over Law: What to Do for Emergency Vehicles and Tow Trucks
 
 URL: https://publicstardrivingschool.com/blog/move-over-law-ontario/
-Published: 2026-12-11. Updated: 2026-12-11.
+Published: 2026-12-11. Updated: 2027-01-01.
 
-Quick answer: When an emergency vehicle with its siren or red or red and blue lights comes up behind you, Ontario law says to stop as close as practicable to the right edge of the road, clear of any intersection. When you approach a stopped emergency vehicle with flashing red or red and blue lights, or a tow truck with flashing amber lights, you must slow down, pass with caution and, on a road with two or more lanes your way, move into another lane if you can do it safely. A first offence carries a fine of $400 to $2,000 and 3 demerit points, and a court can suspend your licence for up to two years.
+Quick answer: When an emergency vehicle with its siren or red or red and blue lights comes up behind you, Ontario law says to stop as close as practicable to the right edge of the road, clear of any intersection. When you approach a stopped emergency vehicle with flashing red or red and blue lights, or a tow truck or work-related vehicle with flashing amber lights, you must slow down, pass with caution and, on a road with two or more lanes your way, move into another lane if you can do it safely. A first offence carries a fine of $400 to $2,000 and 3 demerit points, and a court can suspend your licence for up to two years.
 
 A siren behind you or flashing lights on the shoulder ahead can rattle any new driver. Ontario's "move over" law tells you exactly what to do in both situations, and the penalties for getting it wrong are steep.
 
-This guide explains the rules for emergency vehicles coming toward you, stopped emergency vehicles and tow trucks, and fire trucks, plus a change to the law that starts on January 1, 2027. It is written for drivers in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, but the law is the same across Ontario.
+This guide explains the rules for emergency vehicles coming toward you, stopped emergency vehicles and tow trucks, and fire trucks, plus a change to the law that started on January 1, 2027. It is written for drivers in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, but the law is the same across Ontario.
 
-Everything below comes from section 159 of Ontario's Highway Traffic Act (https://www.ontario.ca/laws/statute/90h08) and the demerit point regulation (O. Reg. 339/94) on ontario.ca, current as of December 2026. Laws can change, so check the official text if you are unsure.
+Everything below comes from section 159 of Ontario's Highway Traffic Act (https://www.ontario.ca/laws/statute/90h08) and the demerit point regulation (O. Reg. 339/94) on ontario.ca, current as of December 2026, with section 159 rechecked on January 1, 2027. Laws can change, so check the official text if you are unsure.
 
 ## What do you do when an ambulance or police car comes up behind you?
 
@@ -2566,7 +2696,8 @@ The rule applies to ambulances, fire department vehicles and police vehicles, am
 The second part of the law covers vehicles that are stopped on the road or shoulder. If you are on the same side of the highway as one of these, you must slow down and pass with caution:
 
 - an emergency vehicle with flashing red lights or red and blue lights,
-- a tow truck with flashing amber lights.
+- a tow truck with flashing amber lights,
+- since January 1, 2027, a work-related vehicle with flashing amber lights.
 
 The law says to slow down with "due regard" for traffic, road conditions and the weather, so that you do not hit the stopped vehicle or put anyone outside it in danger. There is no fixed speed in the law. Slow enough that you could react if a door opened or someone stepped out.
 
@@ -2595,9 +2726,9 @@ An offence committed more than five years after an earlier conviction counts as 
 
 For G1 and G2 drivers, 3 demerit points is a big deal, because novice drivers face warning letters and suspensions at much lower point totals than fully licensed drivers. Our guide to demerit points for G1 and G2 drivers (/blog/g1-g2-demerit-points-ontario/) explains how that works.
 
-## What changes on January 1, 2027?
+## What changed on January 1, 2027?
 
-Ontario has already passed an update to section 159 that comes into force on January 1, 2027. It adds a third type of stopped vehicle you must slow down and move over for:
+An update to section 159 came into force on January 1, 2027. It added a third type of stopped vehicle you must slow down and move over for:
 
 - a work-related vehicle with flashing amber lights.
 
@@ -4839,7 +4970,7 @@ To check your gap, pick a sign or pole ahead. When the car in front passes it, c
 
 ### Collector and express lanes
 
-Through Toronto and Scarborough, the 401 splits into collector and express lanes. The collectors have more exits; the express lanes have fewer exits and are better for longer trips. You can only switch between them at marked transfers, so read the overhead signs early and know which side your exit is on before you get on the highway. If you are not sure, the collectors are usually the safer choice for a new driver. West of Toronto, parts of the 401 also have a carpool lane on the far left; our guide to HOV lane rules in Ontario (/blog/hov-lane-rules-ontario/) explains who can use it and the new hours for 2027.
+Through Toronto and Scarborough, the 401 splits into collector and express lanes. The collectors have more exits; the express lanes have fewer exits and are better for longer trips. You can only switch between them at marked transfers, so read the overhead signs early and know which side your exit is on before you get on the highway. If you are not sure, the collectors are usually the safer choice for a new driver. West of Toronto, parts of the 401 also have a carpool lane on the far left; our guide to HOV lane rules in Ontario (/blog/hov-lane-rules-ontario/) explains who can use it and the new hours for 2027. If your car has trouble while you are out there, see what to do if you break down on the highway (/blog/car-breaks-down-highway-ontario/).
 
 ### Sharing the road with trucks
 

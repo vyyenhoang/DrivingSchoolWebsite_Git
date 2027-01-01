@@ -55,7 +55,7 @@ Most collisions new drivers deal with are small. Here is what Ontario expects:
 4. **Exchange information** with anyone whose vehicle was damaged (see the table below).
 5. **Get the names, addresses and phone numbers of all witnesses.**
 6. **Take photos** of the scene if you have a phone camera and it is safe to do so.
-7. **If your car must be towed,** get the name and licence number of the tow truck operator or company, and make sure you know where your car is being taken.
+7. **If your car must be towed,** get the name and licence number of the tow truck operator or company, and make sure you know where your car is being taken. Our guide to [highway breakdowns and towing rights](/blog/car-breaks-down-highway-ontario/) explains who to call and what you must be shown before you sign.
 8. **Contact your insurance company as soon as possible** if you intend to make a claim.
 
 Moving off the road quickly matters most on highways. If you are still building confidence at highway speed, our guide to [merging onto Highway 401](/blog/highway-401-merging-tips/) covers how to get on and off safely, including using the shoulder.

@@ -1,15 +1,16 @@
 ---
 title: "HOV Lane Rules in Ontario: Who Can Use Them and the New 2027 Hours"
 seo_title: "HOV Lane Rules in Ontario: New Hours for 2027"
-description: "Ontario HOV lanes change on January 1, 2027 to peak hours only. See the new times, who can use the lanes, how to enter and exit, and the $110 fine."
+description: "Ontario HOV lanes changed on January 1, 2027 to peak hours only. See the new times, who can use the lanes, how to enter and exit, and the $110 fine."
 date: 2026-12-25
+updated: 2027-01-01
 keywords: HOV lane rules Ontario, HOV lane hours Ontario 2027, who can use HOV lanes Ontario, HOV lane fine Ontario, HOV lane demerit points, carpool lane Ontario
-answer: "Ontario's HOV lanes are for vehicles with at least two people, plus some exceptions such as motorcycles, buses, licensed taxis and vehicles with green plates. Until the end of 2026 the rule applies 24 hours a day. Starting January 1, 2027 it applies only during peak hours: Monday to Friday from 6 a.m. to 10 a.m. and 2 p.m. to 8 p.m., and Saturday and Sunday from 9 a.m. to 9 p.m. Improper use can bring a $110 fine and 3 demerit points."
+answer: "Ontario's HOV lanes are for vehicles with at least two people, plus some exceptions such as motorcycles, buses, licensed taxis and vehicles with green plates. Since January 1, 2027 the rule applies only during peak hours: Monday to Friday from 6 a.m. to 10 a.m. and 2 p.m. to 8 p.m., and Saturday and Sunday from 9 a.m. to 9 p.m. Improper use can bring a $110 fine and 3 demerit points."
 ---
 
-You are alone in the car on Highway 404, traffic is crawling, and the lane on the far left is wide open. There is a white diamond painted on it. Can you use it? Until now the answer for most solo drivers has been no, at any hour. On January 1, 2027, that changes.
+You are alone in the car on Highway 404, traffic is crawling, and the lane on the far left is wide open. There is a white diamond painted on it. Can you use it? Until the end of 2026 the answer for most solo drivers was no, at any hour. On January 1, 2027, that changed.
 
-The rules below come from ontario.ca's [HOV lanes page](https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes) and [Ontario Regulation 620/05](https://www.ontario.ca/laws/regulation/050620), checked on December 25, 2026.
+The rules below come from ontario.ca's [HOV lanes page](https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes) and [Ontario Regulation 620/05](https://www.ontario.ca/laws/regulation/050620), checked on January 1, 2027.
 
 ## What is an HOV lane?
 
@@ -23,14 +24,14 @@ You can recognize one by:
 
 ## What are the HOV lane hours in Ontario in 2027?
 
-From January 1, 2027, the restrictions apply during peak hours only:
+Since January 1, 2027, the restrictions apply during peak hours only:
 
 | Day | HOV rules apply | Open to all drivers |
 | --- | --- | --- |
 | Monday to Friday | 6 a.m. to 10 a.m. and 2 p.m. to 8 p.m. | All other times |
 | Saturday and Sunday | 9 a.m. to 9 p.m. | All other times |
 
-**Until the end of December 31, 2026**, the lanes stay restricted 24 hours a day, seven days a week. If you are driving alone over the holidays, stay out of the HOV lane unless your vehicle is on the exceptions list below.
+Before that date, the lanes were restricted 24 hours a day, seven days a week. If you are driving alone during peak hours, stay out of the HOV lane unless your vehicle is on the exceptions list below.
 
 The regulation defines peak hours by the day of the week and does not list an exception for statutory holidays. The safe approach is to treat a holiday Monday like any other Monday.
 
@@ -116,7 +117,7 @@ Lane choice, reading overhead signs and planning an exit early are all skills yo
 
 ### Can I drive alone in the HOV lane in Ontario?
 
-From January 1, 2027, yes, outside peak hours. During peak hours you need a second person, unless you drive an exempt vehicle such as a motorcycle or a car with green plates, or hold a HOT permit where those are accepted.
+Yes, outside peak hours, since January 1, 2027. During peak hours you need a second person, unless you drive an exempt vehicle such as a motorcycle or a car with green plates, or hold a HOT permit where those are accepted.
 
 ### Does a baby or child count as a passenger in an HOV lane?
 
@@ -124,7 +125,7 @@ Yes. The regulation asks for at least two persons occupying seating positions an
 
 ### Are HOV lanes open to everyone on weekends?
 
-Not all day. From January 1, 2027, the two person rule applies on Saturdays and Sundays from 9 a.m. to 9 p.m. Outside those hours, anyone can use the lanes.
+Not all day. The two person rule applies on Saturdays and Sundays from 9 a.m. to 9 p.m. Outside those hours, anyone can use the lanes.
 
 ### How many demerit points do you get for an HOV lane ticket?
 

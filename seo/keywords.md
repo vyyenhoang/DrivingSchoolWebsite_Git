@@ -107,4 +107,5 @@ Add new ideas anywhere. Search Console queries go to the top.
 - [x] Right turns and right on red in Ontario: step by step, where to stop, which lane to finish in, fines and demerit points (right turn on red Ontario, right turn road test Ontario; added 2026-12-29 when the queue ran out)
 - [x] Buying a first used car in Ontario: UVIP, safety standards certificate, 13% tax, permit and plate fees, 6 day registration rule (buying a used car in Ontario, first car Ontario; added 2026-12-30 when the queue ran out)
 - [x] Driving near streetcars and buses in Ontario: 2 metre open door rule, passing on the right, bus bays, Toronto red bus lanes (streetcar passing rules Ontario, red bus lanes Toronto; added 2026-12-31 when the queue ran out)
+- [x] Car breakdowns and emergencies on Ontario highways: shoulder steps, 511 or 911, restricted towing zones, towing rights, brake failure, tire blowouts (car breaks down on highway Ontario, restricted towing zone Ontario; added 2027-01-01 when the queue ran out)
 - [ ] Driving lessons in Markham and Stouffville? (check with owner first: not a current service area)

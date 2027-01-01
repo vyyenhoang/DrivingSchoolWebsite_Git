@@ -3,15 +3,16 @@ title: "Ontario's Move Over Law: What to Do for Emergency Vehicles and Tow Truck
 seo_title: Move Over Law in Ontario Explained | Public Star
 description: "Ontario's move over law explained: when to pull over for sirens, how to slow down and change lanes for stopped emergency vehicles and tow trucks, and the fines."
 date: 2026-12-11
+updated: 2027-01-01
 keywords: move over law Ontario, slow down move over Ontario, emergency vehicle rules Ontario, pull over for ambulance Ontario, tow truck move over Ontario, fire truck 150 metres Ontario
-answer: When an emergency vehicle with its siren or red or red and blue lights comes up behind you, Ontario law says to stop as close as practicable to the right edge of the road, clear of any intersection. When you approach a stopped emergency vehicle with flashing red or red and blue lights, or a tow truck with flashing amber lights, you must slow down, pass with caution and, on a road with two or more lanes your way, move into another lane if you can do it safely. A first offence carries a fine of $400 to $2,000 and 3 demerit points, and a court can suspend your licence for up to two years.
+answer: When an emergency vehicle with its siren or red or red and blue lights comes up behind you, Ontario law says to stop as close as practicable to the right edge of the road, clear of any intersection. When you approach a stopped emergency vehicle with flashing red or red and blue lights, or a tow truck or work-related vehicle with flashing amber lights, you must slow down, pass with caution and, on a road with two or more lanes your way, move into another lane if you can do it safely. A first offence carries a fine of $400 to $2,000 and 3 demerit points, and a court can suspend your licence for up to two years.
 ---
 
 A siren behind you or flashing lights on the shoulder ahead can rattle any new driver. Ontario's "move over" law tells you exactly what to do in both situations, and the penalties for getting it wrong are steep.
 
-This guide explains the rules for emergency vehicles coming toward you, stopped emergency vehicles and tow trucks, and fire trucks, plus a change to the law that starts on January 1, 2027. It is written for drivers in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, but the law is the same across Ontario.
+This guide explains the rules for emergency vehicles coming toward you, stopped emergency vehicles and tow trucks, and fire trucks, plus a change to the law that started on January 1, 2027. It is written for drivers in Scarborough, North York, Pickering, Ajax, Whitby and Oshawa, but the law is the same across Ontario.
 
-Everything below comes from section 159 of Ontario's [Highway Traffic Act](https://www.ontario.ca/laws/statute/90h08) and the demerit point regulation (O. Reg. 339/94) on ontario.ca, current as of December 2026. Laws can change, so check the official text if you are unsure.
+Everything below comes from section 159 of Ontario's [Highway Traffic Act](https://www.ontario.ca/laws/statute/90h08) and the demerit point regulation (O. Reg. 339/94) on ontario.ca, current as of December 2026, with section 159 rechecked on January 1, 2027. Laws can change, so check the official text if you are unsure.
 
 ## What do you do when an ambulance or police car comes up behind you?
 
@@ -36,7 +37,8 @@ The rule applies to ambulances, fire department vehicles and police vehicles, am
 The second part of the law covers vehicles that are **stopped** on the road or shoulder. If you are on the same side of the highway as one of these, you must slow down and pass with caution:
 
 - an **emergency vehicle** with flashing red lights or red and blue lights,
-- a **tow truck** with flashing amber lights.
+- a **tow truck** with flashing amber lights,
+- since January 1, 2027, a **work-related vehicle** with flashing amber lights.
 
 The law says to slow down with "due regard" for traffic, road conditions and the weather, so that you do not hit the stopped vehicle or put anyone outside it in danger. There is no fixed speed in the law. Slow enough that you could react if a door opened or someone stepped out.
 
@@ -65,9 +67,9 @@ An offence committed more than five years after an earlier conviction counts as 
 
 For G1 and G2 drivers, 3 demerit points is a big deal, because novice drivers face warning letters and suspensions at much lower point totals than fully licensed drivers. Our guide to [demerit points for G1 and G2 drivers](/blog/g1-g2-demerit-points-ontario/) explains how that works.
 
-## What changes on January 1, 2027?
+## What changed on January 1, 2027?
 
-Ontario has already passed an update to section 159 that comes into force on **January 1, 2027**. It adds a third type of stopped vehicle you must slow down and move over for:
+An update to section 159 came into force on **January 1, 2027**. It added a third type of stopped vehicle you must slow down and move over for:
 
 - a **work-related vehicle** with flashing amber lights.
 
