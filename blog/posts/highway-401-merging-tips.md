@@ -66,7 +66,7 @@ Through Toronto and Scarborough, the 401 splits into **collector** and **express
 
 ### Sharing the road with trucks
 
-The 401 carries a lot of transport trucks. They block more of your view and have large blind spots to the sides and back, so pass them steadily instead of sitting beside them. On many freeways with three or more lanes each way, trucks cannot use the far left lane, so expect them in the centre and right lanes.
+The 401 carries a lot of transport trucks. They block more of your view and have large blind spots to the sides and back, so pass them steadily instead of sitting beside them. On many freeways with three or more lanes each way, trucks cannot use the far left lane, so expect them in the centre and right lanes. Our guide to [driving safely around large trucks](/blog/driving-near-large-trucks-ontario/) covers blind spots, passing and wide turns.
 
 You will also pass police cars, ambulances and tow trucks stopped on the shoulder. Ontario law says to slow down and, when it is safe, move one lane over. Our guide to [Ontario's move over law](/blog/move-over-law-ontario/) explains the rules and fines.
 

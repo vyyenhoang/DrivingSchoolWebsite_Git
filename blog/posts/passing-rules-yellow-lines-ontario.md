@@ -81,7 +81,7 @@ Slow down first and check your right mirror and blind spot for cyclists and pede
 - **Cyclists:** leave at least one metre, as nearly as practicable, and change lanes to pass whenever you can. Our [guide to sharing the road with cyclists](/blog/sharing-road-with-cyclists-ontario/) has the details.
 - **Motorcycles:** a rider who moves to one side of the lane is not inviting you to share it. Change lanes to pass.
 - **Farm machinery and horse-drawn vehicles:** an orange and red slow-moving sign means 40 km/h or less. Stay well back until it is safe to pass.
-- **Large trucks:** they need much more distance to stop, so leave extra room before you move back in.
+- **Large trucks:** they need much more distance to stop, so leave extra room before you move back in. See our guide to [driving near large trucks](/blog/driving-near-large-trucks-ontario/).
 
 ## What should you do when someone passes you?
 
